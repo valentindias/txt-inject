@@ -30,7 +30,11 @@ enum Pinceau {
     /// Met ou retire un effet (double hauteur, clignotement, masque) juste avant le mot de la colonne `c`. nil = pas de place.
     static func effet(_ l: [UInt8], colonne c: Int, _ o: UInt8) -> (ligne: [UInt8], decalage: Int)? {
         var n = l
-        guard let m = mot(l, c) else { n[c] = n[c] == o ? 0x20 : o; return (n, 0) }
+        guard let m = mot(l, c) else {                       // case vide : la frappe continue juste après le code
+            if n[c] == o { n[c] = 0x20; return (n, 0) }
+            if c > 0, n[c - 1] == o { n[c - 1] = 0x20; return (n, -1) }
+            n[c] = o; return (n, 1)
+        }
         let a = m.lowerBound, debut = (l[..<a].lastIndex(where: visible) ?? -1) + 1
         if let p = l[debut..<a].firstIndex(of: o) { n[p] = 0x20; return (n, 0) }
         if a > 0, l[a - 1] == 0x20 { n[a - 1] = o; return (n, 0) }

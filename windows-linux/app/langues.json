@@ -1,0 +1,1562 @@
+{
+"Actualités": [
+"News",
+"Notícias",
+"Noticias",
+"Nachrichten"
+],
+"Météo": [
+"Weather",
+"Tempo",
+"Tiempo",
+"Wetter"
+],
+"Programmes": [
+"TV guide",
+"Programas",
+"Programas",
+"Programm"
+],
+"Sport": [
+"Sport",
+"Desporto",
+"Deportes",
+"Sport"
+],
+"Ville": [
+"City",
+"Cidade",
+"Ciudad",
+"Stadt"
+],
+"rien trouvé à cette adresse": [
+"nothing found at this address",
+"nada encontrado neste endereço",
+"no se ha encontrado nada en esta dirección",
+"unter dieser Adresse nichts gefunden"
+],
+"l'adresse doit commencer par https://": [
+"the address must start with https://",
+"o endereço deve começar por https://",
+"la dirección debe empezar por https://",
+"die Adresse muss mit https:// beginnen"
+],
+"le site a refusé la demande": [
+"the site refused the request",
+"o site recusou o pedido",
+"el sitio ha rechazado la petición",
+"die Website hat die Anfrage abgelehnt"
+],
+"indique une ville": [
+"enter a city",
+"indica uma cidade",
+"indica una ciudad",
+"Stadt angeben"
+],
+"indique une adresse": [
+"enter an address",
+"indica um endereço",
+"indica una dirección",
+"Adresse angeben"
+],
+"ville introuvable": [
+"city not found",
+"cidade não encontrada",
+"ciudad no encontrada",
+"Stadt nicht gefunden"
+],
+"Maintenant": [
+"Now",
+"Agora",
+"Ahora",
+"Jetzt"
+],
+"Vent": [
+"Wind",
+"Vento",
+"Viento",
+"Wind"
+],
+"En ce moment": [
+"On now",
+"Agora",
+"Ahora",
+"Jetzt"
+],
+"Ce soir": [
+"Tonight",
+"Esta noite",
+"Esta noche",
+"Heute Abend"
+],
+"Ensoleillé": [
+"Clear",
+"Céu limpo",
+"Despejado",
+"Klar"
+],
+"Éclaircies": [
+"Sunny spells",
+"Abertas",
+"Claros",
+"Heiter"
+],
+"Couvert": [
+"Overcast",
+"Encoberto",
+"Cubierto",
+"Bedeckt"
+],
+"Brouillard": [
+"Fog",
+"Nevoeiro",
+"Niebla",
+"Nebel"
+],
+"Bruine": [
+"Drizzle",
+"Chuvisco",
+"Llovizna",
+"Sprühregen"
+],
+"Pluie": [
+"Rain",
+"Chuva",
+"Lluvia",
+"Regen"
+],
+"Forte pluie": [
+"Heavy rain",
+"Chuva forte",
+"Lluvia fuerte",
+"Starkregen"
+],
+"Pluie verglaçante": [
+"Freezing rain",
+"Chuva gelada",
+"Lluvia helada",
+"Gefr. Regen"
+],
+"Neige": [
+"Snow",
+"Neve",
+"Nieve",
+"Schnee"
+],
+"Averses": [
+"Showers",
+"Aguaceiros",
+"Chubascos",
+"Schauer"
+],
+"Orages": [
+"Thunderstorms",
+"Trovoada",
+"Tormentas",
+"Gewitter"
+],
+"Normal": [
+"Normal",
+"Normal",
+"Normal",
+"Normal"
+],
+"Haut": [
+"Tall",
+"Alto",
+"Alto",
+"Hoch"
+],
+"Grand": [
+"Large",
+"Grande",
+"Grande",
+"Groß"
+],
+"Très grand": [
+"Extra large",
+"Muito grande",
+"Muy grande",
+"Sehr groß"
+],
+"Géant": [
+"Huge",
+"Gigante",
+"Gigante",
+"Riesig"
+],
+"Dessin / logo": [
+"Drawing / logo",
+"Desenho / logo",
+"Dibujo / logo",
+"Zeichnung / Logo"
+],
+"Photo": [
+"Photo",
+"Foto",
+"Foto",
+"Foto"
+],
+"Une couleur": [
+"One colour",
+"Uma cor",
+"Un color",
+"Eine Farbe"
+],
+"Petite": [
+"Small",
+"Pequena",
+"Pequeña",
+"Klein"
+],
+"Moyenne": [
+"Medium",
+"Média",
+"Mediana",
+"Mittel"
+],
+"Grande": [
+"Large",
+"Grande",
+"Grande",
+"Groß"
+],
+"Page": [
+"Page",
+"Página",
+"Página",
+"Seite"
+],
+"Ajouter des pages…": [
+"Add pages…",
+"Adicionar páginas…",
+"Añadir páginas…",
+"Seiten hinzufügen…"
+],
+"Enregistrer les pages…": [
+"Save pages…",
+"Guardar as páginas…",
+"Guardar las páginas…",
+"Seiten sichern…"
+],
+"■ ARRETER": [
+"■ STOP",
+"■ PARAR",
+"■ DETENER",
+"■ STOPP"
+],
+"● DIFFUSION SIMULEE": [
+"● SIMULATED BROADCAST",
+"● EMISSAO SIMULADA",
+"● EMISION SIMULADA",
+"● SIMULIERTE SENDUNG"
+],
+"CONNEXION…": [
+"CONNECTING…",
+"A LIGAR…",
+"CONECTANDO…",
+"VERBINDUNG…"
+],
+"● EN DIFFUSION": [
+"● ON AIR",
+"● EM EMISSAO",
+"● EN EMISION",
+"● AUF SENDUNG"
+],
+"► DIFFUSER": [
+"► BROADCAST",
+"► EMITIR",
+"► EMITIR",
+"► SENDEN"
+],
+"Simulation : pour découvrir l'app sans matériel": [
+"Simulation: explore the app without hardware",
+"Simulação: para descobrir a app sem equipamento",
+"Simulación: para descubrir la app sin equipo",
+"Simulation: die App ohne Hardware kennenlernen"
+],
+"indique son adresse dans l'onglet 5": [
+"enter its address in tab 5",
+"indica o endereço no separador 5",
+"indica su dirección en la pestaña 5",
+"Adresse in Tab 5 eingeben"
+],
+"  ● SIMULATION": [
+"  ● SIMULATION",
+"  ● SIMULACAO",
+"  ● SIMULACION",
+"  ● SIMULATION"
+],
+"  ● ANTENNE": [
+"  ● ON AIR",
+"  ● NO AR",
+"  ● EN EL AIRE",
+"  ● AUF SENDUNG"
+],
+"Sortie": [
+"Output",
+"Saída",
+"Salida",
+"Ausgabe"
+],
+"Durée": [
+"Time",
+"Duração",
+"Duración",
+"Zeit"
+],
+"Trames": [
+"Fields",
+"Campos",
+"Campos",
+"Halbbilder"
+],
+"Paquets": [
+"Packets",
+"Pacotes",
+"Paquetes",
+"Pakete"
+],
+"Pages": [
+"Pages",
+"Páginas",
+"Páginas",
+"Seiten"
+],
+"Cycle": [
+"Cycle",
+"Ciclo",
+"Ciclo",
+"Zyklus"
+],
+"IMAGE": [
+"PICTURE",
+"IMAGEM",
+"IMAGEN",
+"BILD"
+],
+"SON COUPE": [
+"MUTED",
+"SEM SOM",
+"SIN SONIDO",
+"TON AUS"
+],
+"SON": [
+"SOUND",
+"SOM",
+"SONIDO",
+"TON"
+],
+"Pas de vidéo": [
+"No video",
+"Sem vídeo",
+"Sin vídeo",
+"Kein Video"
+],
+"Choisis un fichier dans l'onglet 1.": [
+"Choose a file in tab 1.",
+"Escolhe um ficheiro no separador 1.",
+"Elige un archivo en la pestaña 1.",
+"Wähle eine Datei in Tab 1."
+],
+"Bibliothèque NDI absente :\ninstalle NDI Tools.": [
+"NDI library missing:\ninstall NDI Tools.",
+"Biblioteca NDI em falta:\ninstala NDI Tools.",
+"Falta la biblioteca NDI:\ninstala NDI Tools.",
+"NDI-Bibliothek fehlt:\nNDI Tools installieren."
+],
+"Choisis une source dans l'onglet 1.": [
+"Choose a source in tab 1.",
+"Escolhe uma fonte no separador 1.",
+"Elige una fuente en la pestaña 1.",
+"Wähle eine Quelle in Tab 1."
+],
+"En attente de": [
+"Waiting for",
+"À espera de",
+"Esperando a",
+"Warten auf"
+],
+"EDITION": [
+"EDITING",
+"EDICAO",
+"EDICION",
+"BEARBEITEN"
+],
+"TELETEXTE": [
+"TELETEXT",
+"TELETEXTO",
+"TELETEXTO",
+"VIDEOTEXT"
+],
+"Reçu comme sur un téléviseur": [
+"Received as on a TV set",
+"Recebido como num televisor",
+"Recibido como en un televisor",
+"Empfang wie am Fernseher"
+],
+"Aperçu": [
+"Preview",
+"Pré-visualização",
+"Vista previa",
+"Vorschau"
+],
+"RECUE": [
+"RECEIVED",
+"RECEBIDA",
+"RECIBIDA",
+"EMPFANGEN"
+],
+"RECHERCHE": [
+"SEARCHING",
+"A PROCURAR",
+"BUSCANDO",
+"SUCHE"
+],
+"Page {0} absente.\n\nTape un autre numéro\nou crée-la dans l'éditeur.": [
+"Page {0} not found.\n\nType another number\nor create it in the editor.",
+"Página {0} inexistente.\n\nEscreve outro número\nou cria-a no editor.",
+"La página {0} no existe.\n\nEscribe otro número\no créala en el editor.",
+"Seite {0} fehlt.\n\nAndere Nummer eingeben\noder im Editor anlegen."
+],
+"◄ SOUS-P": [
+"◄ SUB-P",
+"◄ SUBP",
+"◄ SUBP",
+"◄ UNTERS"
+],
+"SOUS-P ►": [
+"SUB-P ►",
+"SUBP ►",
+"SUBP ►",
+"UNTERS ►"
+],
+"?REVELER": [
+"?REVEAL",
+"?REVELAR",
+"?REVELAR",
+"?AUFDECKEN"
+],
+"Où envoyer le signal": [
+"Where to send the signal",
+"Para onde enviar o sinal",
+"Adónde enviar la señal",
+"Wohin mit dem Signal"
+],
+"Image envoyée avec le télétexte": [
+"Picture sent with the teletext",
+"Imagem enviada com o teletexto",
+"Imagen enviada con el teletexto",
+"Bild zum Videotext"
+],
+"Barres": [
+"Bars",
+"Barras",
+"Barras",
+"Balken"
+],
+"Grille": [
+"Grid",
+"Grelha",
+"Rejilla",
+"Gitter"
+],
+"Noir": [
+"Black",
+"Preto",
+"Negro",
+"Schwarz"
+],
+"Fichier vidéo": [
+"Video file",
+"Ficheiro de vídeo",
+"Archivo de vídeo",
+"Videodatei"
+],
+"CHOISIR…": [
+"CHOOSE…",
+"ESCOLHER…",
+"ELEGIR…",
+"WAHLEN…"
+],
+"aucun fichier": [
+"no file",
+"nenhum ficheiro",
+"ningún archivo",
+"keine Datei"
+],
+"Source NDI": [
+"NDI source",
+"Fonte NDI",
+"Fuente NDI",
+"NDI-Quelle"
+],
+"Aucune source trouvée": [
+"No source found",
+"Nenhuma fonte encontrada",
+"No se encontró ninguna fuente",
+"Keine Quelle gefunden"
+],
+"choisir…": [
+"choose…",
+"escolher…",
+"elegir…",
+"wählen…"
+],
+"La vidéo démarre avec DIFFUSER et tourne en boucle.": [
+"The video starts with BROADCAST and loops.",
+"O vídeo começa com EMITIR e repete-se.",
+"El vídeo empieza con EMITIR y se repite en bucle.",
+"Das Video startet mit SENDEN und läuft in Schleife."
+],
+"Image et télétexte en SDI, sans le son. Pour un téléviseur : convertisseur vers composite conservant le télétexte.": [
+"Picture and teletext over SDI, without sound. For a TV set: a converter to composite that keeps the teletext.",
+"Imagem e teletexto em SDI, sem som. Para um televisor: conversor para composto que conserve o teletexto.",
+"Imagen y teletexto por SDI, sin sonido. Para un televisor: conversor a compuesto que conserve el teletexto.",
+"Bild und Videotext über SDI, ohne Ton. Für einen Fernseher: Composite-Wandler, der den Videotext erhält."
+],
+"Le Pi reçoit le télétexte seul : cette image reste sur le Mac. Son adresse se règle dans l'onglet 5.": [
+"The Pi only receives the teletext: this picture stays on the Mac. Set its address in tab 5.",
+"O Pi só recebe o teletexto: esta imagem fica no Mac. O endereço define-se no separador 5.",
+"El Pi solo recibe el teletexto: esta imagen se queda en el Mac. Su dirección se ajusta en la pestaña 5.",
+"Der Pi erhält nur den Videotext: dieses Bild bleibt auf dem Mac. Adresse in Tab 5."
+],
+"PRET": [
+"READY",
+"PRONTO",
+"LISTO",
+"BEREIT"
+],
+"A REGLER": [
+"TO SET UP",
+"A DEFINIR",
+"POR AJUSTAR",
+"EINRICHTEN"
+],
+"NON DETECTE": [
+"NOT DETECTED",
+"NAO DETETADO",
+"NO DETECTADO",
+"NICHT ERKANNT"
+],
+"Langue": [
+"Language",
+"Idioma",
+"Idioma",
+"Sprache"
+],
+"Signal": [
+"Signal",
+"Sinal",
+"Señal",
+"Signal"
+],
+"Lignes par trame": [
+"Lines per field",
+"Linhas por campo",
+"Líneas por campo",
+"Zeilen pro Halbbild"
+],
+"Sous-page affichée": [
+"Subpage shown for",
+"Duração da subpágina",
+"Duración de subpágina",
+"Unterseite sichtbar"
+],
+"Moins de lignes : pages plus lentes à arriver. Se règle à l'arrêt.": [
+"Fewer lines: pages take longer to arrive. Set while stopped.",
+"Menos linhas: as páginas demoram mais a chegar. Ajusta-se com a emissão parada.",
+"Menos líneas: las páginas tardan más en llegar. Se ajusta con la emisión detenida.",
+"Weniger Zeilen: Seiten kommen langsamer an. Nur im Stillstand einstellbar."
+],
+"Service": [
+"Service",
+"Serviço",
+"Servicio",
+"Dienst"
+],
+"Nom du service": [
+"Service name",
+"Nome do serviço",
+"Nombre del servicio",
+"Name des Dienstes"
+],
+"Adresse du Pi": [
+"Pi address",
+"Endereço do Pi",
+"Dirección del Pi",
+"Adresse des Pi"
+],
+"ESSAYER": [
+"TEST",
+"TESTAR",
+"PROBAR",
+"TESTEN"
+],
+"Modèle du Pi": [
+"Pi model",
+"Modelo do Pi",
+"Modelo del Pi",
+"Pi-Modell"
+],
+"Heure du Mac dans l'en-tête": [
+"Mac time in the header",
+"Hora do Mac no cabeçalho",
+"Hora del Mac en la cabecera",
+"Uhrzeit des Mac in der Kopfzeile"
+],
+"+ AJOUTER .T42 / .TTI…": [
+"+ ADD .T42 / .TTI…",
+"+ ADICIONAR .T42 / .TTI…",
+"+ ANADIR .T42 / .TTI…",
+"+ .T42 / .TTI LADEN…"
+],
+"ENREGISTRER TOUT…": [
+"SAVE ALL…",
+"GUARDAR TUDO…",
+"GUARDAR TODO…",
+"ALLES SICHERN…"
+],
+"TOUT RETIRER…": [
+"REMOVE ALL…",
+"RETIRAR TUDO…",
+"QUITAR TODO…",
+"ALLE ENTFERNEN…"
+],
+"Case cochée = page diffusée": [
+"Ticked = page broadcast",
+"Marcada = página emitida",
+"Marcada = página emitida",
+"Angekreuzt = wird gesendet"
+],
+" · {0} sous-pages": [
+" · {0} subpages",
+" · {0} subpáginas",
+" · {0} subpáginas",
+" · {0} Unterseiten"
+],
+"Retirer de la liste": [
+"Remove from the list",
+"Retirar da lista",
+"Quitar de la lista",
+"Aus der Liste entfernen"
+],
+"Rouge": [
+"Red",
+"Vermelho",
+"Rojo",
+"Rot"
+],
+"Vert": [
+"Green",
+"Verde",
+"Verde",
+"Grün"
+],
+"Jaune": [
+"Yellow",
+"Amarelo",
+"Amarillo",
+"Gelb"
+],
+"Bleu": [
+"Blue",
+"Azul",
+"Azul",
+"Blau"
+],
+"Magenta": [
+"Magenta",
+"Magenta",
+"Magenta",
+"Magenta"
+],
+"Cyan": [
+"Cyan",
+"Ciano",
+"Cian",
+"Cyan"
+],
+"Blanc": [
+"White",
+"Branco",
+"Blanco",
+"Weiß"
+],
+"+ PAGE": [
+"+ PAGE",
+"+ PAGINA",
+"+ PAGINA",
+"+ SEITE"
+],
+"DUPLIQUER": [
+"DUPLICATE",
+"DUPLICAR",
+"DUPLICAR",
+"DUPLIZIEREN"
+],
+"IMAGE…": [
+"PICTURE…",
+"IMAGEM…",
+"IMAGEN…",
+"BILD…"
+],
+"+ SOUS-PAGE": [
+"+ SUBPAGE",
+"+ SUBPAGINA",
+"+ SUBPAGINA",
+"+ UNTERSEITE"
+],
+"ANNULER": [
+"UNDO",
+"ANULAR",
+"DESHACER",
+"ZURUCK"
+],
+"VIDER LA LIGNE": [
+"CLEAR ROW",
+"LIMPAR LINHA",
+"VACIAR LINEA",
+"ZEILE LEEREN"
+],
+"Souris": [
+"Mouse",
+"Rato",
+"Ratón",
+"Maus"
+],
+"Curseur": [
+"Cursor",
+"Cursor",
+"Cursor",
+"Cursor"
+],
+"Colorier": [
+"Paint",
+"Pintar",
+"Pintar",
+"Malen"
+],
+"Fond": [
+"Fill",
+"Fundo",
+"Fondo",
+"Grund"
+],
+"Texte": [
+"Text",
+"Texto",
+"Texto",
+"Text"
+],
+"Gomme": [
+"Eraser",
+"Borracha",
+"Goma",
+"Radierer"
+],
+"Effets": [
+"Effects",
+"Efeitos",
+"Efectos",
+"Effekte"
+],
+"DOUBLE": [
+"DOUBLE",
+"DUPLA",
+"DOBLE",
+"DOPPELT"
+],
+"CLIGNOTE": [
+"FLASH",
+"PISCAR",
+"PARPADEO",
+"BLINKEN"
+],
+"MASQUE": [
+"CONCEAL",
+"OCULTO",
+"OCULTO",
+"VERDECKT"
+],
+"VALIDER": [
+"APPLY",
+"APLICAR",
+"APLICAR",
+"OK"
+],
+"REMPLIR": [
+"FILL IN",
+"PREENCHER",
+"RELLENAR",
+"AUSFULLEN"
+],
+"Complète les liens vides et écrit leurs noms sur la ligne 24": [
+"Fills the empty links and writes their names on row 24",
+"Preenche as ligações vazias e escreve os nomes na linha 24",
+"Rellena los enlaces vacíos y escribe sus nombres en la línea 24",
+"Füllt leere Links und schreibt ihre Namen in Zeile 24"
+],
+"Pavé mosaïque": [
+"Mosaic pad",
+"Bloco de mosaico",
+"Bloque de mosaico",
+"Mosaikblock"
+],
+"Ligne {0} · colonne {1}": [
+"Row {0} · column {1}",
+"Linha {0} · coluna {1}",
+"Línea {0} · columna {1}",
+"Zeile {0} · Spalte {1}"
+],
+"Couleur : change le mot sous le curseur et le texte que tu tapes.": [
+"Colour: changes the word under the cursor and the text you type.",
+"Cor: muda a palavra sob o cursor e o texto que escreves.",
+"Color: cambia la palabra bajo el cursor y el texto que escribes.",
+"Farbe: ändert das Wort unter dem Cursor und den Text, den du tippst."
+],
+"Pavé : dessine dans la case, avec la même couleur.": [
+"Pad: draws in the cell, with the same colour.",
+"Bloco: desenha na célula, com a mesma cor.",
+"Bloque: dibuja en la celda, con el mismo color.",
+"Block: zeichnet in der Zelle, in derselben Farbe."
+],
+"Effets : du mot sous le curseur à la fin de la ligne ; reclique pour enlever.": [
+"Effects: from the word under the cursor to the end of the row; click again to remove.",
+"Efeitos: da palavra sob o cursor ao fim da linha; clica de novo para retirar.",
+"Efectos: de la palabra bajo el cursor al final de la línea; vuelve a hacer clic para quitar.",
+"Effekte: vom Wort unter dem Cursor bis zum Zeilenende; erneut klicken zum Entfernen."
+],
+"Texte à poser": [
+"Text to place",
+"Texto a colocar",
+"Texto a colocar",
+"Text einsetzen"
+],
+"Ton texte ici": [
+"Your text here",
+"O teu texto aqui",
+"Tu texto aquí",
+"Dein Text hier"
+],
+"1 ligne de haut.": [
+"1 row high.",
+"1 linha de altura.",
+"1 línea de alto.",
+"1 Zeile hoch."
+],
+"Double hauteur du télétexte, 2 lignes.": [
+"Teletext double height, 2 rows.",
+"Altura dupla do teletexto, 2 linhas.",
+"Doble altura del teletexto, 2 líneas.",
+"Doppelte Höhe des Videotexts, 2 Zeilen."
+],
+"Capitales en mosaïque, 2 lignes, 19 lettres de large.": [
+"Mosaic capitals, 2 rows, 19 letters wide.",
+"Maiúsculas em mosaico, 2 linhas, 19 letras de largura.",
+"Mayúsculas en mosaico, 2 líneas, 19 letras de ancho.",
+"Großbuchstaben als Mosaik, 2 Zeilen, 19 Zeichen breit."
+],
+"En mosaïque, 3 ou 4 lignes, 13 lettres de large.": [
+"Mosaic, 3 or 4 rows, 13 letters wide.",
+"Em mosaico, 3 ou 4 linhas, 13 letras de largura.",
+"En mosaico, 3 o 4 líneas, 13 letras de ancho.",
+"Als Mosaik, 3 oder 4 Zeilen, 13 Zeichen breit."
+],
+"En mosaïque, 5 à 7 lignes, 6 lettres de large.": [
+"Mosaic, 5 to 7 rows, 6 letters wide.",
+"Em mosaico, 5 a 7 linhas, 6 letras de largura.",
+"En mosaico, de 5 a 7 líneas, 6 letras de ancho.",
+"Als Mosaik, 5 bis 7 Zeilen, 6 Zeichen breit."
+],
+"TERMINER": [
+"DONE",
+"TERMINAR",
+"TERMINAR",
+"FERTIG"
+],
+"ENLEVER": [
+"REMOVE",
+"RETIRAR",
+"QUITAR",
+"ENTFERNEN"
+],
+"Couleur": [
+"Colour",
+"Cor",
+"Color",
+"Farbe"
+],
+"Sans fond": [
+"No background",
+"Sem fundo",
+"Sin fondo",
+"Ohne Hintergrund"
+],
+"Effacer": [
+"Erase",
+"Apagar",
+"Borrar",
+"Löschen"
+],
+"Image en télétexte": [
+"Picture as teletext",
+"Imagem em teletexto",
+"Imagen en teletexto",
+"Bild als Videotext"
+],
+"Luminosité": [
+"Brightness",
+"Luminosidade",
+"Brillo",
+"Helligkeit"
+],
+"Inverser": [
+"Invert",
+"Inverter",
+"Invertir",
+"Umkehren"
+],
+"Dessin : couleurs nettes. Photo : trame de points.": [
+"Drawing: clean colours. Photo: dot pattern.",
+"Desenho: cores nítidas. Foto: trama de pontos.",
+"Dibujo: colores nítidos. Foto: trama de puntos.",
+"Zeichnung: klare Farben. Foto: Punktraster."
+],
+"AUTRE IMAGE…": [
+"OTHER PICTURE…",
+"OUTRA IMAGEM…",
+"OTRA IMAGEN…",
+"ANDERES BILD…"
+],
+"Dupliquer la page {0}": [
+"Duplicate page {0}",
+"Duplicar a página {0}",
+"Duplicar la página {0}",
+"Seite {0} duplizieren"
+],
+"Nouvelle page vierge": [
+"New blank page",
+"Nova página vazia",
+"Nueva página en blanco",
+"Neue leere Seite"
+],
+"Numéro de la page": [
+"Page number",
+"Número da página",
+"Número de página",
+"Seitennummer"
+],
+"Tout est copié : textes, couleurs, sous-pages et liens Fastext.": [
+"Everything is copied: text, colours, subpages and Fastext links.",
+"Tudo é copiado: textos, cores, subpáginas e ligações Fastext.",
+"Se copia todo: textos, colores, subpáginas y enlaces Fastext.",
+"Alles wird kopiert: Texte, Farben, Unterseiten und Fastext-Links."
+],
+"Numéro libre. La page sera entièrement vide.": [
+"Number available. The page will be completely empty.",
+"Número livre. A página ficará totalmente vazia.",
+"Número libre. La página estará totalmente vacía.",
+"Nummer frei. Die Seite ist ganz leer."
+],
+"CREER": [
+"CREATE",
+"CRIAR",
+"CREAR",
+"ANLEGEN"
+],
+"FERMER": [
+"CLOSE",
+"FECHAR",
+"CERRAR",
+"SCHLIESSEN"
+],
+"Pages automatiques": [
+"Automatic pages",
+"Páginas automáticas",
+"Páginas automáticas",
+"Automatik-Seiten"
+],
+"Sous-titres": [
+"Subtitles",
+"Legendas",
+"Subtítulos",
+"Untertitel"
+],
+"Sous-titres (page 888)": [
+"Subtitles (page 888)",
+"Legendas (página 888)",
+"Subtítulos (página 888)",
+"Untertitel (Seite 888)"
+],
+"CHOISIR UN .SRT…": [
+"CHOOSE AN .SRT…",
+"ESCOLHER UM .SRT…",
+"ELEGIR UN .SRT…",
+".SRT WAHLEN…"
+],
+"{0} · {1} sous-titres": [
+"{0} · {1} subtitles",
+"{0} · {1} legendas",
+"{0} · {1} subtítulos",
+"{0} · {1} Untertitel"
+],
+"VOIR LA PAGE 888": [
+"VIEW PAGE 888",
+"VER A PAGINA 888",
+"VER LA PAGINA 888",
+"SEITE 888 ZEIGEN"
+],
+"(aucun sous-titre en ce moment)": [
+"(no subtitle right now)",
+"(nenhuma legenda neste momento)",
+"(ningún subtítulo en este momento)",
+"(gerade kein Untertitel)"
+],
+"Le minutage commence quand tu cliques sur DIFFUSER.": [
+"Timing starts when you click BROADCAST.",
+"O tempo começa a contar quando clicas em EMITIR.",
+"El tiempo empieza al hacer clic en EMITIR.",
+"Die Zeit läuft ab dem Klick auf SENDEN."
+],
+"Sortie / Image": [
+"Output / Picture",
+"Saída / Imagem",
+"Salida / Imagen",
+"Ausgabe / Bild"
+],
+"Éditeur": [
+"Editor",
+"Editor",
+"Editor",
+"Editor"
+],
+"Télétexte": [
+"Teletext",
+"Teletexto",
+"Teletexto",
+"Videotext"
+],
+"Journal": [
+"Log",
+"Registo",
+"Registro",
+"Protokoll"
+],
+"Paramètres": [
+"Settings",
+"Definições",
+"Ajustes",
+"Einstellungen"
+],
+"Simulation": [
+"Simulation",
+"Simulação",
+"Simulación",
+"Simulation"
+],
+"Aucun matériel · tout reste sur ce Mac": [
+"No hardware · everything stays on this Mac",
+"Sem equipamento · tudo fica neste Mac",
+"Sin equipo · todo se queda en este Mac",
+"Keine Hardware · alles bleibt auf diesem Mac"
+],
+"Composite PAL · Pi 1 à 4 et Zero · réseau (SSH)": [
+"Composite PAL · Pi 1 to 4 and Zero · network (SSH)",
+"PAL composto · Pi 1 a 4 e Zero · rede (SSH)",
+"PAL compuesto · Pi 1 a 4 y Zero · red (SSH)",
+"Composite PAL · Pi 1 bis 4 und Zero · Netzwerk (SSH)"
+],
+"Mire à barres": [
+"Colour bars",
+"Barras de cor",
+"Barras de color",
+"Farbbalken"
+],
+"Bienvenue dans TXT-INJECT. Aucun matériel nécessaire : choisis « Simulation » puis DIFFUSER.": [
+"Welcome to TXT-INJECT. No hardware needed: choose “Simulation”, then BROADCAST.",
+"Bem-vindo ao TXT-INJECT. Não é preciso equipamento: escolhe «Simulação» e depois EMITIR.",
+"Te damos la bienvenida a TXT-INJECT. No hace falta equipo: elige «Simulación» y luego EMITIR.",
+"Willkommen bei TXT-INJECT. Keine Hardware nötig: „Simulation“ wählen, dann SENDEN."
+],
+"Automatique": [
+"Automatic",
+"Automático",
+"Automático",
+"Automatisch"
+],
+"Démo": [
+"Demo",
+"Demo",
+"Demo",
+"Demo"
+],
+"Copie de {0}": [
+"Copy of {0}",
+"Cópia de {0}",
+"Copia de {0}",
+"Kopie von {0}"
+],
+"(sans texte)": [
+"(no text)",
+"(sem texto)",
+"(sin texto)",
+"(ohne Text)"
+],
+"{0} : fichier illisible ou format non pris en charge (.t42 ou .tti).": [
+"{0}: unreadable file or unsupported format (.t42 or .tti).",
+"{0}: ficheiro ilegível ou formato não suportado (.t42 ou .tti).",
+"{0}: archivo ilegible o formato no compatible (.t42 o .tti).",
+"{0}: Datei unlesbar oder Format nicht unterstützt (.t42 oder .tti)."
+],
+"{0} : aucune page trouvée.": [
+"{0}: no page found.",
+"{0}: nenhuma página encontrada.",
+"{0}: no se encontró ninguna página.",
+"{0}: keine Seite gefunden."
+],
+"{0} : {1} pages ajoutées.": [
+"{0}: {1} pages added.",
+"{0}: {1} páginas adicionadas.",
+"{0}: {1} páginas añadidas.",
+"{0}: {1} Seiten hinzugefügt."
+],
+"Captures TXT-DIRECT (.t42, de préférence -squash) ou pages .tti": [
+"TXT-DIRECT captures (.t42, preferably -squash) or .tti pages",
+"Capturas do TXT-DIRECT (.t42, de preferência -squash) ou páginas .tti",
+"Capturas de TXT-DIRECT (.t42, preferiblemente -squash) o páginas .tti",
+"TXT-DIRECT-Aufnahmen (.t42, möglichst -squash) oder .tti-Seiten"
+],
+"mes-pages.tti": [
+"my-pages.tti",
+"as-minhas-paginas.tti",
+"mis-paginas.tti",
+"meine-seiten.tti"
+],
+"Pages enregistrées : {0}": [
+"Pages saved: {0}",
+"Páginas guardadas: {0}",
+"Páginas guardadas: {0}",
+"Seiten gesichert: {0}"
+],
+"Enregistrement impossible : {0}": [
+"Could not save: {0}",
+"Não foi possível guardar: {0}",
+"No se pudo guardar: {0}",
+"Sichern nicht möglich: {0}"
+],
+"Retirer les {0} pages ?": [
+"Remove all {0} pages?",
+"Retirar as {0} páginas?",
+"¿Quitar las {0} páginas?",
+"Alle {0} Seiten entfernen?"
+],
+"Les pages non enregistrées dans un fichier seront perdues.": [
+"Pages not saved to a file will be lost.",
+"As páginas não guardadas num ficheiro serão perdidas.",
+"Las páginas no guardadas en un archivo se perderán.",
+"Nicht in einer Datei gesicherte Seiten gehen verloren."
+],
+"Annuler": [
+"Cancel",
+"Cancelar",
+"Cancelar",
+"Abbrechen"
+],
+"Retirer": [
+"Remove",
+"Retirar",
+"Quitar",
+"Entfernen"
+],
+"Page {0} retirée de la liste (le fichier d'origine n'est pas touché).": [
+"Page {0} removed from the list (the original file is untouched).",
+"Página {0} retirada da lista (o ficheiro original não é alterado).",
+"Página {0} quitada de la lista (el archivo original no se modifica).",
+"Seite {0} aus der Liste entfernt (die Originaldatei bleibt unverändert)."
+],
+"Diffusion simulée démarrée : {0} pages, {1} lignes par trame.": [
+"Simulated broadcast started: {0} pages, {1} lines per field.",
+"Emissão simulada iniciada: {0} páginas, {1} linhas por campo.",
+"Emisión simulada iniciada: {0} páginas, {1} líneas por campo.",
+"Simulierte Sendung gestartet: {0} Seiten, {1} Zeilen pro Halbbild."
+],
+"Diffusion vers {0} : {1} pages, {2} lignes par trame.": [
+"Broadcasting to {0}: {1} pages, {2} lines per field.",
+"Emissão para {0}: {1} páginas, {2} linhas por campo.",
+"Emisión hacia {0}: {1} páginas, {2} líneas por campo.",
+"Sendung an {0}: {1} Seiten, {2} Zeilen pro Halbbild."
+],
+"{0} images en retard pendant la diffusion.": [
+"{0} late frames during the broadcast.",
+"{0} imagens atrasadas durante a emissão.",
+"{0} imágenes con retraso durante la emisión.",
+"{0} verspätete Bilder während der Sendung."
+],
+"Diffusion arrêtée après {0}.": [
+"Broadcast stopped after {0}.",
+"Emissão parada após {0}.",
+"Emisión detenida tras {0}.",
+"Sendung nach {0} gestoppt."
+],
+"{0} connecté.": [
+"{0} connected.",
+"{0} ligado.",
+"{0} conectado.",
+"{0} verbunden."
+],
+"Adresse attendue : utilisateur@adresse": [
+"Expected: user@address",
+"Formato: utilizador@endereço",
+"Formato: usuario@dirección",
+"Erwartet: benutzer@adresse"
+],
+"Essai…": [
+"Testing…",
+"A testar…",
+"Probando…",
+"Test läuft…"
+],
+"{0} : prêt.": [
+"{0}: ready.",
+"{0}: pronto.",
+"{0}: listo.",
+"{0}: bereit."
+],
+"Couleur prête : tape ton texte": [
+"Colour ready: type your text",
+"Cor pronta: escreve o texto",
+"Color listo: escribe el texto",
+"Farbe bereit: Text eintippen"
+],
+"Ligne pleine : pas de case libre pour l'effet": [
+"Row full: no free cell for the effect",
+"Linha cheia: sem célula livre para o efeito",
+"Línea llena: no hay celda libre para el efecto",
+"Zeile voll: keine freie Zelle für den Effekt"
+],
+"Clique une case, choisis une couleur, puis tape": [
+"Click a cell, pick a colour, then type",
+"Clica numa célula, escolhe uma cor e escreve",
+"Haz clic en una celda, elige un color y escribe",
+"Zelle anklicken, Farbe wählen, dann tippen"
+],
+"Clique ou glisse pour peindre ; clique un mot pour le recolorer": [
+"Click or drag to paint; click a word to recolour it",
+"Clica ou arrasta para pintar; clica numa palavra: muda a cor",
+"Clic o arrastra para pintar; clic en palabra: cambia su color",
+"Klicken oder ziehen zum Malen; Wort anklicken zum Umfärben"
+],
+"Clique une ligne pour colorier son fond": [
+"Click a row to colour its background",
+"Clica numa linha para colorir o fundo",
+"Haz clic en una línea para colorear su fondo",
+"Zeile anklicken, um den Hintergrund zu färben"
+],
+"Écris ton texte en bas, puis clique où le poser": [
+"Type your text below, then click where to place it",
+"Escreve o texto em baixo e clica onde o colocar",
+"Escribe el texto abajo y haz clic donde ponerlo",
+"Unten Text eingeben, dann Position anklicken"
+],
+"Choisis une image en bas à droite": [
+"Choose a picture at the bottom right",
+"Escolhe uma imagem em baixo à direita",
+"Elige una imagen abajo a la derecha",
+"Unten rechts ein Bild wählen"
+],
+"Clique ou glisse pour effacer textes et dessins": [
+"Click or drag to erase text and drawings",
+"Clica ou arrasta para apagar textos e desenhos",
+"Clic o arrastra para borrar textos y dibujos",
+"Klicken oder ziehen löscht Texte und Zeichnungen"
+],
+"Écris d'abord ton texte en bas à droite": [
+"First type your text at the bottom right",
+"Escreve primeiro o texto em baixo à direita",
+"Escribe primero el texto abajo a la derecha",
+"Erst unten rechts den Text eingeben"
+],
+"Glisse pour déplacer ; Entrée pour terminer": [
+"Drag to move; Enter to finish",
+"Arrasta para mover; Enter para terminar",
+"Arrastra para mover; Intro para terminar",
+"Ziehen zum Verschieben; Enter zum Beenden"
+],
+"Tout ne tient pas : monte le texte ou réduis la taille": [
+"It does not all fit: move the text up or choose a smaller size",
+"Não cabe tudo: sobe o texto ou reduz o tamanho",
+"No cabe todo: sube el texto o reduce el tamaño",
+"Passt nicht ganz: Text höher setzen oder kleiner wählen"
+],
+"Image à transformer en mosaïque de télétexte": [
+"Picture to turn into a teletext mosaic",
+"Imagem a transformar em mosaico de teletexto",
+"Imagen que se convertirá en mosaico de teletexto",
+"Bild, das in ein Videotext-Mosaik verwandelt wird"
+],
+"{0} : image illisible.": [
+"{0}: unreadable picture.",
+"{0}: imagem ilegível.",
+"{0}: imagen ilegible.",
+"{0}: Bild nicht lesbar."
+],
+"Image illisible": [
+"Unreadable picture",
+"Imagem ilegível",
+"Imagen ilegible",
+"Bild nicht lesbar"
+],
+"Effacé": [
+"Erased",
+"Apagado",
+"Borrado",
+"Gelöscht"
+],
+"Peint": [
+"Painted",
+"Pintado",
+"Pintado",
+"Gemalt"
+],
+"Peint au plus proche : il manque une case pour un code couleur": [
+"Painted as closely as possible: no cell left for a colour code",
+"Pintado o mais próximo possível: falta uma célula para um código de cor",
+"Pintado lo más parecido posible: falta una celda para un código de color",
+"So genau wie möglich gemalt: Eine Zelle für einen Farbcode fehlt"
+],
+"Le noir efface les dessins, pas le texte": [
+"Black erases drawings, not text",
+"O preto apaga os desenhos, não o texto",
+"El negro borra los dibujos, no el texto",
+"Schwarz löscht Zeichnungen, nicht den Text"
+],
+"Rien à colorier ici : clique sur un mot": [
+"Nothing to colour here: click a word",
+"Nada para colorir aqui: clica numa palavra",
+"Nada que colorear aquí: haz clic en una palabra",
+"Hier gibt es nichts zu färben: Wort anklicken"
+],
+"Pas de case libre pour la couleur : ajoute un espace avant": [
+"No free cell for the colour: add a space before it",
+"Sem célula livre para a cor: acrescenta um espaço antes",
+"No hay celda libre para el color: añade un espacio delante",
+"Keine freie Zelle für die Farbe: Leerzeichen davor einfügen"
+],
+"Colorié ; texte décalé pour loger la couleur": [
+"Coloured; text shifted to fit the colour",
+"Colorido; texto deslocado para caber a cor",
+"Coloreado; texto desplazado para alojar el color",
+"Gefärbt; Text für die Farbe verschoben"
+],
+"Déjà de cette couleur": [
+"Already this colour",
+"Já tem esta cor",
+"Ya tiene este color",
+"Hat schon diese Farbe"
+],
+"Colorié": [
+"Coloured",
+"Colorido",
+"Coloreado",
+"Gefärbt"
+],
+"Choisis un numéro de 100 à 899.": [
+"Choose a number from 100 to 899.",
+"Escolhe um número de 100 a 899.",
+"Elige un número de 100 a 899.",
+"Nummer von 100 bis 899 wählen."
+],
+"La page {0} existe déjà.": [
+"Page {0} already exists.",
+"A página {0} já existe.",
+"La página {0} ya existe.",
+"Seite {0} gibt es schon."
+],
+"Page {0} créée.": [
+"Page {0} created.",
+"Página {0} criada.",
+"Página {0} creada.",
+"Seite {0} angelegt."
+],
+"Page {0} dupliquée en {1}.": [
+"Page {0} duplicated as {1}.",
+"Página {0} duplicada como {1}.",
+"Página {0} duplicada como {1}.",
+"Seite {0} als {1} dupliziert."
+],
+"Accueil": [
+"Home",
+"Início",
+"Inicio",
+"Start"
+],
+"Vidéo choisie : {0}": [
+"Video chosen: {0}",
+"Vídeo escolhido: {0}",
+"Vídeo elegido: {0}",
+"Video gewählt: {0}"
+],
+"Sous-titres illisibles.": [
+"Unreadable subtitles.",
+"Legendas ilegíveis.",
+"Subtítulos ilegibles.",
+"Untertitel nicht lesbar."
+],
+"{0} : aucun sous-titre trouvé.": [
+"{0}: no subtitle found.",
+"{0}: nenhuma legenda encontrada.",
+"{0}: no se encontró ningún subtítulo.",
+"{0}: keine Untertitel gefunden."
+],
+"{0} : {1} sous-titres, page 888.": [
+"{0}: {1} subtitles, page 888.",
+"{0}: {1} legendas, página 888.",
+"{0}: {1} subtítulos, página 888.",
+"{0}: {1} Untertitel, Seite 888."
+],
+"chargement…": [
+"loading…",
+"a carregar…",
+"cargando…",
+"wird geladen…"
+],
+"numéro de 100 à 899": [
+"number from 100 to 899",
+"número de 100 a 899",
+"número de 100 a 899",
+"Nummer von 100 bis 899"
+],
+"la page {0} est déjà prise": [
+"page {0} is already used",
+"a página {0} já está ocupada",
+"la página {0} ya está ocupada",
+"Seite {0} ist schon belegt"
+],
+"à jour, {0}": [
+"updated {0}",
+"atualizado, {0}",
+"al día, {0}",
+"Stand {0}"
+],
+"Sauvegarde automatique impossible : {0}": [
+"Autosave failed: {0}",
+"Gravação automática impossível: {0}",
+"Guardado automático imposible: {0}",
+"Automatisches Sichern nicht möglich: {0}"
+],
+"Session précédente illisible, mise de côté.": [
+"Previous session unreadable, set aside.",
+"Sessão anterior ilegível, posta de parte.",
+"Sesión anterior ilegible, apartada.",
+"Vorherige Sitzung unlesbar, beiseitegelegt."
+],
+"Session précédente reprise : {0} pages.": [
+"Previous session restored: {0} pages.",
+"Sessão anterior retomada: {0} páginas.",
+"Sesión anterior recuperada: {0} páginas.",
+"Vorherige Sitzung wiederhergestellt: {0} Seiten."
+],
+"jack 3,5 mm": [
+"3.5 mm jack",
+"jack de 3,5 mm",
+"jack de 3,5 mm",
+"3,5-mm-Klinke"
+],
+"prise RCA jaune (A, B) ou {0} (A+, B+)": [
+"yellow RCA socket (A, B) or {0} (A+, B+)",
+"RCA amarela (A, B) ou {0} (A+, B+)",
+"RCA amarillo (A, B) o {0} (A+, B+)",
+"gelbe Cinchbuchse (A, B) oder {0} (A+, B+)"
+],
+"contacts « TV » à souder": [
+"“TV” pads to solder",
+"contactos «TV» a soldar",
+"contactos «TV» para soldar",
+"„TV“-Kontakte zum Löten"
+],
+"contacts à souder sous la carte": [
+"pads to solder under the board",
+"contactos a soldar por baixo da placa",
+"contactos para soldar bajo la placa",
+"Kontakte zum Löten unter der Platine"
+],
+" · 512 Mo minimum": [
+" · 512 MB minimum",
+" · mínimo 512 MB",
+" · mínimo 512 MB",
+" · mindestens 512 MB"
+],
+"{0} : modèle non compatible, prends un Pi 1 à 4 ou un Zero": [
+"{0}: model not compatible, use a Pi 1 to 4 or a Zero",
+"{0}: modelo não compatível, usa um Pi 1 a 4 ou um Zero",
+"{0}: modelo no compatible, usa un Pi 1 a 4 o un Zero",
+"{0}: Modell nicht kompatibel, nimm Pi 1 bis 4 oder Zero"
+],
+"la liaison avec le Pi s'est interrompue": [
+"the link to the Pi was interrupted",
+"a ligação ao Pi foi interrompida",
+"se ha cortado la conexión con el Pi",
+"die Verbindung zum Pi wurde unterbrochen"
+],
+"raspi-teletext n'est pas installé sur le Pi (voir pi/installer.sh)": [
+"raspi-teletext is not installed on the Pi (see pi/installer.sh)",
+"o raspi-teletext não está instalado no Pi (ver pi/installer.sh)",
+"raspi-teletext no está instalado en el Pi (ver pi/installer.sh)",
+"raspi-teletext ist auf dem Pi nicht installiert (siehe pi/installer.sh)"
+],
+"sudo demande un mot de passe sur le Pi": [
+"sudo asks for a password on the Pi",
+"o sudo pede uma palavra-passe no Pi",
+"sudo pide una contraseña en el Pi",
+"sudo verlangt auf dem Pi ein Passwort"
+],
+"le Pi refuse la connexion : clé SSH à installer (ssh-copy-id)": [
+"the Pi refuses the connection: install an SSH key (ssh-copy-id)",
+"o Pi recusa a ligação: instalar uma chave SSH (ssh-copy-id)",
+"el Pi rechaza la conexión: instala una clave SSH (ssh-copy-id)",
+"der Pi lehnt ab: SSH-Schlüssel einrichten (ssh-copy-id)"
+],
+"Pi injoignable": [
+"Pi unreachable",
+"Pi inacessível",
+"Pi inaccesible",
+"Pi nicht erreichbar"
+],
+"le pilote Desktop Video n'est pas installé": [
+"the Desktop Video driver is not installed",
+"o controlador Desktop Video não está instalado",
+"el controlador Desktop Video no está instalado",
+"der Treiber Desktop Video ist nicht installiert"
+],
+"aucun boîtier Blackmagic avec sortie n'est branché": [
+"no Blackmagic device with an output is connected",
+"nenhum equipamento Blackmagic com saída está ligado",
+"no hay ningún equipo Blackmagic con salida conectado",
+"kein Blackmagic-Gerät mit Ausgang angeschlossen"
+],
+"ce boîtier ne sort pas de PAL 625i": [
+"this device cannot output PAL 625i",
+"este equipamento não tem saída PAL 625i",
+"este equipo no tiene salida PAL 625i",
+"dieses Gerät gibt kein PAL 625i aus"
+],
+"ce boîtier refuse les lignes du télétexte": [
+"this device refuses the teletext lines",
+"este equipamento recusa as linhas do teletexto",
+"este equipo rechaza las líneas del teletexto",
+"dieses Gerät lehnt die Videotextzeilen ab"
+],
+"le boîtier est peut-être utilisé par une autre app": [
+"the device may be in use by another app",
+"o equipamento talvez esteja a ser usado por outra app",
+"puede que otra app esté usando el equipo",
+"das Gerät wird vielleicht von einer anderen App benutzt"
+],
+"Lignes télétexte du signal : trame 1 en haut, trame 2 en bas.": [
+"Teletext lines of the signal: field 1 on top, field 2 below.",
+"Linhas de teletexto do sinal: campo 1 em cima, campo 2 em baixo.",
+"Líneas de teletexto de la señal: campo 1 arriba, campo 2 abajo.",
+"Videotextzeilen des Signals: Halbbild 1 oben, Halbbild 2 unten."
+]
+}

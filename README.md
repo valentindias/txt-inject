@@ -1,8 +1,24 @@
 # TXT-INJECT
 
-Pendant de TXT-DIRECT : fabrique un signal contenant du télétexte.
+Met du télétexte dans un signal vidéo qui sort de l'ordinateur. Pendant de [TXT-DIRECT](https://github.com/valentindias/txt-direct), qui l'extrait des cassettes VHS.
 
-**État : app complète et moteur en ligne de commande. Sorties Raspberry Pi et Blackmagic programmées, jamais essayées avec le matériel ni sur un téléviseur.**
+*Puts teletext into a video signal leaving the computer: page editor, picture-to-mosaic, subtitles, automatic news, weather and TV guide pages. Interface in French, English, Portuguese, Spanish and German.*
+
+## Télécharger
+**[Dernière version](https://github.com/valentindias/txt-inject/releases/latest)**
+
+| | Mac (puce Apple, macOS 14 ou plus) | Windows et Linux (x64), version d'essai |
+|---|---|---|
+| Éditeur, images, sous-titres, pages automatiques, simulation | oui | oui |
+| Sortie Raspberry Pi (composite PAL) | oui | oui |
+| Sortie UltraStudio Monitor 3G (SDI), source NDI | oui | non |
+
+Mac : au premier lancement, si macOS dit que l'app est endommagée, `xattr -dr com.apple.quarantine /Applications/TXT-INJECT.app`.
+Windows : « Informations complémentaires », puis « Exécuter quand même ». Linux : `./txt-inject`.
+
+## Développement
+
+**État : app complète et moteur en ligne de commande. La version Windows/Linux est testée sur Mac, pas encore sur ces systèmes. Sorties Raspberry Pi et Blackmagic programmées, jamais essayées avec le matériel ni sur un téléviseur.**
 
     ./App/build-app.sh && open build/TXT-INJECT.app
 
@@ -30,5 +46,12 @@ Sources lues : `.t42` (TXT-DIRECT, de préférence la version `-squash`) et `.tt
 
 Session (pages et réglages) enregistrée toutes les 3 s dans `~/Library/Application Support/TXT-INJECT/session.json`.
 
+## Windows et Linux (`windows-linux/`)
+Application Electron, portage du code Swift. `app/moteur.js` (pages, paquets), `dessin.js` (éditeur, images), `auto.js`, `liaison.js` (Pi), `renderer.js` (interface). `langues.json` et `glyphes.json` sont produits depuis l'app Mac par `outils/`.
+
+    windows-linux/tests/moteur.sh                              # compare le moteur à celui du Mac, octet par octet
+    windows-linux/tests/interface.sh <electron> <dossier>      # vrais clics et vraie frappe, faux Pi
+    windows-linux/construire.sh                                # paquets dans build/publication/
+
 ## À faire
-Essais avec le Pi, l'UltraStudio et un téléviseur. Son en SDI.
+Essais sous Windows et Linux, essais avec le Pi, l'UltraStudio et un téléviseur. Son en SDI.

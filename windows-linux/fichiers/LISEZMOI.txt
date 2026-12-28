@@ -1,0 +1,38 @@
+TXT-INJECT 1.0 - version d'essai pour Windows et Linux (64 bits)
+English below
+
+LANCER
+  Windows : dézipper tout le dossier, puis ouvrir TXT-INJECT.exe.
+            Si SmartScreen s'affiche : « Informations complémentaires », puis « Exécuter quand même ».
+  Linux   : décompresser, puis lancer ./txt-inject (./installer-menu.sh l'ajoute au menu).
+
+SORTIE RASPBERRY PI (composite PAL, Pi 1 à 4 et Zero)
+  1. Copier pi/installer.sh sur le Pi et le lancer : bash installer.sh, puis redémarrer le Pi.
+     Attention : la sortie HDMI du Pi est ensuite coupée.
+  2. Créer une clé SSH sans phrase secrète (ssh-keygen) et ajouter la clé publique au Pi,
+     dans ~/.ssh/authorized_keys. La connexion par mot de passe n'est pas prise en charge.
+  3. Dans TXT-INJECT, onglet 5 : indiquer l'adresse (pi@192.168.1.50), puis ESSAYER.
+
+LIMITES
+  Pas de sortie UltraStudio (SDI) ni de source NDI : seulement dans la version Mac.
+  Aucune sortie n'a encore été essayée avec un vrai Raspberry Pi.
+
+------------------------------------------------------------------------------
+
+TXT-INJECT 1.0 - test version for Windows and Linux (64-bit)
+
+START
+  Windows: unzip the whole folder, then open TXT-INJECT.exe.
+           If SmartScreen appears: "More info", then "Run anyway".
+  Linux:   extract, then run ./txt-inject (./installer-menu.sh adds it to the menu).
+
+RASPBERRY PI OUTPUT (composite PAL, Pi 1 to 4 and Zero)
+  1. Copy pi/installer.sh to the Pi and run it: bash installer.sh, then reboot the Pi.
+     Warning: the Pi's HDMI output is switched off afterwards.
+  2. Create an SSH key without a passphrase (ssh-keygen) and add the public key to
+     ~/.ssh/authorized_keys on the Pi. Password login is not supported.
+  3. In TXT-INJECT, tab 5: enter the address (pi@192.168.1.50), then TEST.
+
+LIMITS
+  No UltraStudio (SDI) output and no NDI source: Mac version only.
+  No output has been tested with a real Raspberry Pi yet.
