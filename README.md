@@ -53,5 +53,12 @@ Application Electron, portage du code Swift. `app/moteur.js` (pages, paquets), `
     windows-linux/tests/interface.sh <electron> <dossier>      # vrais clics et vraie frappe, faux Pi
     windows-linux/construire.sh                                # paquets dans build/publication/
 
+## Publier une version
+1. Changer le numéro dans `App/build-app.sh` et `windows-linux/app/package.json`.
+2. Après une modification de l'app Mac, la reporter dans `windows-linux/app/`, puis relancer `windows-linux/outils/extraire-langues.py` si des textes ont changé.
+3. Lancer tous les essais : `tests/lancer.sh`, `tests/app.sh`, `tests/modules.sh`, `windows-linux/tests/moteur.sh`, `windows-linux/tests/interface.sh`.
+4. Construire : `App/build-app.sh` et `windows-linux/construire.sh`. Le zip Mac contient l'app, `pi/`, `exemples/` et `LICENCES-TIERCES.md`.
+5. Joindre les trois archives et `SHA256SUMS.txt` à la version GitHub.
+
 ## À faire
 Essais sous Windows et Linux, essais avec le Pi, l'UltraStudio et un téléviseur. Son en SDI.
