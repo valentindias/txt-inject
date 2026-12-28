@@ -1,0 +1,52 @@
+DE,Pages de démonstration TXT-INJECT
+PN,10000
+SC,0000
+RE,4
+PS,8000
+OL,1,D]CMTXT-INJECT
+OL,4,GTélétexte émis par l'ordinateur
+OL,6,F101  Météo
+OL,8,C200  Mire
+OL,10,B888  Sous-titres
+OL,24,AAccueil BMétéo CMire FAide
+FL,100,101,200,300,8FF,100
+PN,10101
+SC,0001
+RE,4
+PS,8000
+OL,1,D]CMMÉTÉO 1/2
+OL,4,GParis : 4 degrés, éclaircies
+OL,6,FOù ça ? Là-bas, être près du lac
+OL,24,AAccueil BMétéo CMire FAide
+FL,100,101,200,300,8FF,100
+PN,10102
+SC,0002
+RE,4
+PS,8000
+OL,1,D]CMMÉTÉO 2/2
+OL,4,GDemain : gelées, forêt brumeuse
+OL,24,AAccueil BMétéo CMire FAide
+FL,100,101,200,300,8FF,100
+PN,20000
+SC,0000
+RE,4
+PS,8000
+OL,1,D]CMMIRE
+OL,4,G0123456789 ABCDEFGHIJKLMNOPQRS
+OL,6,Fabcdefghijklmnopqrstuvwxyz
+OL,24,AAccueil BMétéo CMire FAide
+FL,100,101,200,300,8FF,100
+OL,14,QRSTUVW0123456789:;<=>?pqrstuvwxyz{|}~
+PN,30000
+SC,0000
+RE,4
+PS,8000
+OL,1,D]CMAIDE
+OL,4,GTapez le numéro de la page
+OL,24,AAccueil BMétéo CMire FAide
+FL,100,101,200,300,8FF,100
+PN,88800
+SC,0000
+RE,4
+PS,8003
+OL,22,MKKBonsoir à tous
