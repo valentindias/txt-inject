@@ -24,7 +24,7 @@ cat > "$A/Contents/Info.plist" <<P
 <plist version="1.0"><dict>
 <key>CFBundleName</key><string>TXT-INJECT</string><key>CFBundleIdentifier</key><string>fr.valentin.txt-inject</string>
 <key>CFBundleExecutable</key><string>TXTInject</string><key>CFBundleIconFile</key><string>AppIcon</string>
-<key>CFBundlePackageType</key><string>APPL</string><key>CFBundleShortVersionString</key><string>1.0</string><key>CFBundleVersion</key><string>1</string>
+<key>CFBundlePackageType</key><string>APPL</string><key>CFBundleShortVersionString</key><string>1.1</string><key>CFBundleVersion</key><string>2</string>
 <key>LSMinimumSystemVersion</key><string>14.0</string><key>NSHighResolutionCapable</key><true/><key>CFBundleDevelopmentRegion</key><string>fr</string>
 <key>NSLocalNetworkUsageDescription</key><string>TXT-INJECT reçoit les sources NDI et envoie le télétexte au Raspberry Pi par le réseau local.</string>
 <key>NSBonjourServices</key><array><string>_ndi._tcp</string></array>

@@ -1,4 +1,4 @@
-TXT-INJECT 1.0 - version d'essai pour Windows et Linux (64 bits)
+TXT-INJECT 1.1 - version d'essai pour Windows et Linux (64 bits)
 English below
 
 LANCER
@@ -19,7 +19,7 @@ LIMITES
 
 ------------------------------------------------------------------------------
 
-TXT-INJECT 1.0 - test version for Windows and Linux (64-bit)
+TXT-INJECT 1.1 - test version for Windows and Linux (64-bit)
 
 START
   Windows: unzip the whole folder, then open TXT-INJECT.exe.

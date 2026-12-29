@@ -1,7 +1,7 @@
 {
   "name": "txt-inject",
   "productName": "TXT-INJECT",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Télétexte dans un signal vidéo : éditeur, contenu automatique, sortie Raspberry Pi",
   "main": "main.js",
   "private": true,
