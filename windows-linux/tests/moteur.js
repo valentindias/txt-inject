@@ -52,8 +52,8 @@ for (const l of Object.keys(L.LANGUES)) {
     ['programmes', { emissions: Array.from({ length: 40 }, (_, i) => ({ chaine: `Chaîne ${i}`, titre: `Le grand film du soir numéro ${i}`, debut: new Date(+quand - 6e5), fin: new Date(+quand + 36e5) })) }]];
   tous(`pages automatiques (${l})`, d, ([ty, x], i) => { const p = Auto.composer(ty, x, 0x110, liens, quand, quand); return p.length === ref.autos[l][i].length && p.every((q, k) => { const r = ref.autos[l][i][k]; return q.code === r.code && q.jeu === r.jeu && ['rangees', 'extras'].every((z) => M.cles(r[z]).every((n) => eg(q[z][n], r[z][n])) && M.cles(q[z]).length === M.cles(r[z]).length); }); });
 }
-// chaque texte de l'interface existe dans les cinq langues
+// chaque texte de l'interface existe dans les six langues
 const src = ['renderer.js', 'auto.js', 'liaison.js'].filter((f) => fs.existsSync(__dirname + '/' + A + f)).map((f) => fs.readFileSync(__dirname + '/' + A + f, 'utf8')).join('\n');
 const cles = [...src.matchAll(/\bt\((?:'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)")/g)].map((m) => (m[1] ?? m[2]).replace(/\\n/g, '\n').replace(/\\(.)/g, '$1'));
-tous('textes traduits', [...new Set(cles)], (k) => (L.TEXTES[k] || L.PROPRES[k] || []).length === 4);
+tous('textes traduits', [...new Set(cles)], (k) => (L.TEXTES[k] || L.PROPRES[k] || []).length === 5);
 process.exit(ok ? 0 : 1);

@@ -53,15 +53,15 @@ final class LiaisonPi: @unchecked Sendable {
         if essai { try? entree.fileHandleForWriting.close() }
     }
 
-    static func incompatible(_ m: String) -> String { tr("\(m) : modèle non compatible, prends un Pi 1 à 4 ou un Zero", "\(m): model not compatible, use a Pi 1 to 4 or a Zero", "\(m): modelo não compatível, usa um Pi 1 a 4 ou um Zero", "\(m): modelo no compatible, usa un Pi 1 a 4 o un Zero", "\(m): Modell nicht kompatibel, nimm Pi 1 bis 4 oder Zero") }
+    static func incompatible(_ m: String) -> String { tr("\(m) : modèle non compatible, prends un Pi 1 à 4 ou un Zero", "\(m): model not compatible, use a Pi 1 to 4 or a Zero", "\(m): modelo não compatível, usa um Pi 1 a 4 ou um Zero", "\(m): modelo no compatible, usa un Pi 1 a 4 o un Zero", "\(m): Modell nicht kompatibel, nimm Pi 1 bis 4 oder Zero", "\(m): modello non compatibile, usa un Pi da 1 a 4 o uno Zero") }
     static func raison(_ code: Int32, _ detail: String, connectee: Bool) -> String {
-        if connectee { return tr("la liaison avec le Pi s'est interrompue", "the link to the Pi was interrupted", "a ligação ao Pi foi interrompida", "se ha cortado la conexión con el Pi", "die Verbindung zum Pi wurde unterbrochen") }
+        if connectee { return tr("la liaison avec le Pi s'est interrompue", "the link to the Pi was interrupted", "a ligação ao Pi foi interrompida", "se ha cortado la conexión con el Pi", "die Verbindung zum Pi wurde unterbrochen", "il collegamento con il Pi si è interrotto") }
         switch code {
-        case 3: return tr("raspi-teletext n'est pas installé sur le Pi (voir pi/installer.sh)", "raspi-teletext is not installed on the Pi (see pi/installer.sh)", "o raspi-teletext não está instalado no Pi (ver pi/installer.sh)", "raspi-teletext no está instalado en el Pi (ver pi/installer.sh)", "raspi-teletext ist auf dem Pi nicht installiert (siehe pi/installer.sh)")
-        case 4: return tr("sudo demande un mot de passe sur le Pi", "sudo asks for a password on the Pi", "o sudo pede uma palavra-passe no Pi", "sudo pide una contraseña en el Pi", "sudo verlangt auf dem Pi ein Passwort")
+        case 3: return tr("raspi-teletext n'est pas installé sur le Pi (voir pi/installer.sh)", "raspi-teletext is not installed on the Pi (see pi/installer.sh)", "o raspi-teletext não está instalado no Pi (ver pi/installer.sh)", "raspi-teletext no está instalado en el Pi (ver pi/installer.sh)", "raspi-teletext ist auf dem Pi nicht installiert (siehe pi/installer.sh)", "raspi-teletext non è installato sul Pi (vedi pi/installer.sh)")
+        case 4: return tr("sudo demande un mot de passe sur le Pi", "sudo asks for a password on the Pi", "o sudo pede uma palavra-passe no Pi", "sudo pide una contraseña en el Pi", "sudo verlangt auf dem Pi ein Passwort", "sudo chiede una password sul Pi")
         default:
-            if detail.contains("Permission denied") { return tr("le Pi refuse la connexion : clé SSH à installer (ssh-copy-id)", "the Pi refuses the connection: install an SSH key (ssh-copy-id)", "o Pi recusa a ligação: instalar uma chave SSH (ssh-copy-id)", "el Pi rechaza la conexión: instala una clave SSH (ssh-copy-id)", "der Pi lehnt ab: SSH-Schlüssel einrichten (ssh-copy-id)") }
-            return tr("Pi injoignable", "Pi unreachable", "Pi inacessível", "Pi inaccesible", "Pi nicht erreichbar") + (detail.isEmpty ? "" : " (\(detail))")
+            if detail.contains("Permission denied") { return tr("le Pi refuse la connexion : clé SSH à installer (ssh-copy-id)", "the Pi refuses the connection: install an SSH key (ssh-copy-id)", "o Pi recusa a ligação: instalar uma chave SSH (ssh-copy-id)", "el Pi rechaza la conexión: instala una clave SSH (ssh-copy-id)", "der Pi lehnt ab: SSH-Schlüssel einrichten (ssh-copy-id)", "il Pi rifiuta la connessione: chiave SSH da installare (ssh-copy-id)") }
+            return tr("Pi injoignable", "Pi unreachable", "Pi inacessível", "Pi inaccesible", "Pi nicht erreichbar", "Pi irraggiungibile") + (detail.isEmpty ? "" : " (\(detail))")
         }
     }
 
@@ -159,11 +159,11 @@ final class Antenne: @unchecked Sendable {
     }
     static func raison(_ c: String) -> String {
         switch c {
-        case "PILOTE": return tr("le pilote Desktop Video n'est pas installé", "the Desktop Video driver is not installed", "o controlador Desktop Video não está instalado", "el controlador Desktop Video no está instalado", "der Treiber Desktop Video ist nicht installiert")
-        case "ABSENT", "SORTIE": return tr("aucun boîtier Blackmagic avec sortie n'est branché", "no Blackmagic device with an output is connected", "nenhum equipamento Blackmagic com saída está ligado", "no hay ningún equipo Blackmagic con salida conectado", "kein Blackmagic-Gerät mit Ausgang angeschlossen")
-        case "PAL": return tr("ce boîtier ne sort pas de PAL 625i", "this device cannot output PAL 625i", "este equipamento não tem saída PAL 625i", "este equipo no tiene salida PAL 625i", "dieses Gerät gibt kein PAL 625i aus")
-        case "VBI": return tr("ce boîtier refuse les lignes du télétexte", "this device refuses the teletext lines", "este equipamento recusa as linhas do teletexto", "este equipo rechaza las líneas del teletexto", "dieses Gerät lehnt die Videotextzeilen ab")
-        default: return tr("le boîtier est peut-être utilisé par une autre app", "the device may be in use by another app", "o equipamento talvez esteja a ser usado por outra app", "puede que otra app esté usando el equipo", "das Gerät wird vielleicht von einer anderen App benutzt")
+        case "PILOTE": return tr("le pilote Desktop Video n'est pas installé", "the Desktop Video driver is not installed", "o controlador Desktop Video não está instalado", "el controlador Desktop Video no está instalado", "der Treiber Desktop Video ist nicht installiert", "il driver Desktop Video non è installato")
+        case "ABSENT", "SORTIE": return tr("aucun boîtier Blackmagic avec sortie n'est branché", "no Blackmagic device with an output is connected", "nenhum equipamento Blackmagic com saída está ligado", "no hay ningún equipo Blackmagic con salida conectado", "kein Blackmagic-Gerät mit Ausgang angeschlossen", "nessun dispositivo Blackmagic con uscita è collegato")
+        case "PAL": return tr("ce boîtier ne sort pas de PAL 625i", "this device cannot output PAL 625i", "este equipamento não tem saída PAL 625i", "este equipo no tiene salida PAL 625i", "dieses Gerät gibt kein PAL 625i aus", "questo dispositivo non esce in PAL 625i")
+        case "VBI": return tr("ce boîtier refuse les lignes du télétexte", "this device refuses the teletext lines", "este equipamento recusa as linhas do teletexto", "este equipo rechaza las líneas del teletexto", "dieses Gerät lehnt die Videotextzeilen ab", "questo dispositivo rifiuta le righe del teletext")
+        default: return tr("le boîtier est peut-être utilisé par une autre app", "the device may be in use by another app", "o equipamento talvez esteja a ser usado por outra app", "puede que otra app esté usando el equipo", "das Gerät wird vielleicht von einer anderen App benutzt", "il dispositivo è forse usato da un'altra app")
         }
     }
 

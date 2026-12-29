@@ -231,7 +231,7 @@ struct VBIStrip: View {
             }
         }
         .overlay(Rectangle().stroke(TT.magenta.opacity(0.5), lineWidth: 1))
-        .help(tr("Lignes télétexte du signal : trame 1 en haut, trame 2 en bas.", "Teletext lines of the signal: field 1 on top, field 2 below.", "Linhas de teletexto do sinal: campo 1 em cima, campo 2 em baixo.", "Líneas de teletexto de la señal: campo 1 arriba, campo 2 abajo.", "Videotextzeilen des Signals: Halbbild 1 oben, Halbbild 2 unten."))
+        .help(tr("Lignes télétexte du signal : trame 1 en haut, trame 2 en bas.", "Teletext lines of the signal: field 1 on top, field 2 below.", "Linhas de teletexto do sinal: campo 1 em cima, campo 2 em baixo.", "Líneas de teletexto de la señal: campo 1 arriba, campo 2 abajo.", "Videotextzeilen des Signals: Halbbild 1 oben, Halbbild 2 unten.", "Righe teletext del segnale: semiquadro 1 in alto, semiquadro 2 in basso."))
     }
 }
 

@@ -28,7 +28,7 @@ cat > "$A/Contents/Info.plist" <<P
 <key>LSMinimumSystemVersion</key><string>14.0</string><key>NSHighResolutionCapable</key><true/><key>CFBundleDevelopmentRegion</key><string>fr</string>
 <key>NSLocalNetworkUsageDescription</key><string>TXT-INJECT reçoit les sources NDI et envoie le télétexte au Raspberry Pi par le réseau local.</string>
 <key>NSBonjourServices</key><array><string>_ndi._tcp</string></array>
-<key>CFBundleLocalizations</key><array><string>fr</string><string>en</string><string>pt</string><string>es</string><string>de</string></array>
+<key>CFBundleLocalizations</key><array><string>fr</string><string>en</string><string>pt</string><string>es</string><string>de</string><string>it</string></array>
 </dict></plist>
 P
 codesign --force --sign - "$A"

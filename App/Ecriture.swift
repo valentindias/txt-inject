@@ -7,11 +7,11 @@ enum Taille: Int, CaseIterable {
     case normale, haute, grande, tresGrande, geante
     var nom: String {
         switch self {
-        case .normale: return tr("Normal", "Normal", "Normal", "Normal", "Normal")
-        case .haute: return tr("Haut", "Tall", "Alto", "Alto", "Hoch")
-        case .grande: return tr("Grand", "Large", "Grande", "Grande", "Groß")
-        case .tresGrande: return tr("Très grand", "Extra large", "Muito grande", "Muy grande", "Sehr groß")
-        case .geante: return tr("Géant", "Huge", "Gigante", "Gigante", "Riesig")
+        case .normale: return tr("Normal", "Normal", "Normal", "Normal", "Normal", "Normale")
+        case .haute: return tr("Haut", "Tall", "Alto", "Alto", "Hoch", "Alto")
+        case .grande: return tr("Grand", "Large", "Grande", "Grande", "Groß", "Grande")
+        case .tresGrande: return tr("Très grand", "Extra large", "Muito grande", "Muy grande", "Sehr groß", "Molto grande")
+        case .geante: return tr("Géant", "Huge", "Gigante", "Gigante", "Riesig", "Gigante")
         }
     }
 }

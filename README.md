@@ -2,7 +2,7 @@
 
 Met du télétexte dans un signal vidéo qui sort de l'ordinateur. Pendant de [TXT-DIRECT](https://github.com/valentindias/txt-direct), qui l'extrait des cassettes VHS.
 
-*Puts teletext into a video signal leaving the computer: page editor, picture-to-mosaic, subtitles, automatic news, weather and TV guide pages. Interface in French, English, Portuguese, Spanish and German.*
+*Puts teletext into a video signal leaving the computer: page editor, picture-to-mosaic, subtitles, automatic news, weather and TV guide pages. Interface in French, English, Portuguese, Spanish, German and Italian.*
 
 ## Télécharger
 **[Dernière version](https://github.com/valentindias/txt-inject/releases/latest)**
@@ -42,7 +42,7 @@ Sources lues : `.t42` (TXT-DIRECT, de préférence la version `-squash`) et `.tt
 - **Blackmagic** (`App/natif/decklink.cpp`) : PAL 625i en SDI, image et lignes 7-22 / 320-335 (`bmdVideoOutputVANC`), sans son. Demande Desktop Video. Matériel visé : UltraStudio Monitor 3G, puis convertisseur SDI → composite conservant ces lignes (à trouver). En-têtes du SDK DeckLink 12.0 dans `App/natif/decklink/`.
 
 ## App (`App/`)
-`Modele.swift` (état, simulation, éditeur, sous-titres), `Interface.swift` (fenêtre, 5 onglets), `Colorier.swift` (pinceau, gomme, frappe en couleur, effets), `Ecriture.swift` (texte en 5 tailles), `ImageTeletexte.swift` (image → mosaïque), `Langues.swift` (fr, en, pt, es, de), `Sorties.swift` (liaison SSH avec le Pi, images SDI, réception NDI), `ContenuAuto.swift` (actualités et sport en RSS, météo Open-Meteo, programmes XMLTV), `Mires.swift`, `natif/` (ponts C pour NDI et DeckLink), `Theme.swift` et `Rendu.swift` (repris de TXT-DIRECT). Essais : `tests/app.sh` (éditeur, fichiers, langues) et `tests/modules.sh` (faux Pi, source NDI locale, vidéo, contenu automatique, session). La simulation fait passer les vrais paquets du moteur dans un téléviseur virtuel ; rien ne sort du Mac.
+`Modele.swift` (état, simulation, éditeur, sous-titres), `Interface.swift` (fenêtre, 5 onglets), `Colorier.swift` (pinceau, gomme, frappe en couleur, effets), `Ecriture.swift` (texte en 5 tailles), `ImageTeletexte.swift` (image → mosaïque), `Langues.swift` (fr, en, pt, es, de, it), `Sorties.swift` (liaison SSH avec le Pi, images SDI, réception NDI), `ContenuAuto.swift` (actualités et sport en RSS, météo Open-Meteo, programmes XMLTV), `Mires.swift`, `natif/` (ponts C pour NDI et DeckLink), `Theme.swift` et `Rendu.swift` (repris de TXT-DIRECT). Essais : `tests/app.sh` (éditeur, fichiers, langues) et `tests/modules.sh` (faux Pi, source NDI locale, vidéo, contenu automatique, session). La simulation fait passer les vrais paquets du moteur dans un téléviseur virtuel ; rien ne sort du Mac.
 
 Session (pages et réglages) enregistrée toutes les 3 s dans `~/Library/Application Support/TXT-INJECT/session.json`.
 

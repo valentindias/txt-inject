@@ -9,9 +9,9 @@ enum StyleImage: CaseIterable {
     case dessin, photo, uneCouleur
     var nom: String {
         switch self {
-        case .dessin: return tr("Dessin / logo", "Drawing / logo", "Desenho / logo", "Dibujo / logo", "Zeichnung / Logo")
-        case .photo: return tr("Photo", "Photo", "Foto", "Foto", "Foto")
-        case .uneCouleur: return tr("Une couleur", "One colour", "Uma cor", "Un color", "Eine Farbe")
+        case .dessin: return tr("Dessin / logo", "Drawing / logo", "Desenho / logo", "Dibujo / logo", "Zeichnung / Logo", "Disegno / logo")
+        case .photo: return tr("Photo", "Photo", "Foto", "Foto", "Foto", "Foto")
+        case .uneCouleur: return tr("Une couleur", "One colour", "Uma cor", "Un color", "Eine Farbe", "Un colore")
         }
     }
 }
@@ -19,10 +19,10 @@ enum GrandeurImage: Int, CaseIterable {
     case petite = 6, moyenne = 11, grande = 17, page = 23          // hauteur maximale en lignes
     var nom: String {
         switch self {
-        case .petite: return tr("Petite", "Small", "Pequena", "Pequeña", "Klein")
-        case .moyenne: return tr("Moyenne", "Medium", "Média", "Mediana", "Mittel")
-        case .grande: return tr("Grande", "Large", "Grande", "Grande", "Groß")
-        case .page: return tr("Page", "Page", "Página", "Página", "Seite")
+        case .petite: return tr("Petite", "Small", "Pequena", "Pequeña", "Klein", "Piccola")
+        case .moyenne: return tr("Moyenne", "Medium", "Média", "Mediana", "Mittel", "Media")
+        case .grande: return tr("Grande", "Large", "Grande", "Grande", "Groß", "Grande")
+        case .page: return tr("Page", "Page", "Página", "Página", "Seite", "Pagina")
         }
     }
 }

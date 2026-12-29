@@ -5,13 +5,13 @@ enum TypeAuto: Int, CaseIterable, Codable {
     case actualites, meteo, programmes, sport
     var nom: String {
         switch self {
-        case .actualites: return tr("Actualités", "News", "Notícias", "Noticias", "Nachrichten")
-        case .meteo: return tr("Météo", "Weather", "Tempo", "Tiempo", "Wetter")
-        case .programmes: return tr("Programmes", "TV guide", "Programas", "Programas", "Programm")
-        case .sport: return tr("Sport", "Sport", "Desporto", "Deportes", "Sport")
+        case .actualites: return tr("Actualités", "News", "Notícias", "Noticias", "Nachrichten", "Notizie")
+        case .meteo: return tr("Météo", "Weather", "Tempo", "Tiempo", "Wetter", "Meteo")
+        case .programmes: return tr("Programmes", "TV guide", "Programas", "Programas", "Programm", "Programmi")
+        case .sport: return tr("Sport", "Sport", "Desporto", "Deportes", "Sport", "Sport")
         }
     }
-    var invite: String { self == .meteo ? tr("Ville", "City", "Cidade", "Ciudad", "Stadt") : self == .programmes ? "https://… (XMLTV)" : "https://… (RSS)" }
+    var invite: String { self == .meteo ? tr("Ville", "City", "Cidade", "Ciudad", "Stadt", "Città") : self == .programmes ? "https://… (XMLTV)" : "https://… (RSS)" }
     /// Minutes entre deux téléchargements.
     var delai: Double { self == .programmes ? 360 : self == .meteo ? 30 : 10 }
     static let defauts = [ModuleAuto(numero: "110", source: "https://www.francetvinfo.fr/titres.rss"), ModuleAuto(numero: "120", source: ""),
@@ -25,20 +25,20 @@ enum DonneesAuto { case titres(String, [String]), meteo(Meteo), emissions([Emiss
 
 enum Auto {
     static func erreur(_ t: String) -> Erreur { Erreur(t) }
-    static var vide: Erreur { erreur(tr("rien trouvé à cette adresse", "nothing found at this address", "nada encontrado neste endereço", "no se ha encontrado nada en esta dirección", "unter dieser Adresse nichts gefunden")) }
+    static var vide: Erreur { erreur(tr("rien trouvé à cette adresse", "nothing found at this address", "nada encontrado neste endereço", "no se ha encontrado nada en esta dirección", "unter dieser Adresse nichts gefunden", "nessun risultato a questo indirizzo")) }
 
     // MARK: Téléchargement
 
     static func telecharger(_ u: URL) async throws -> Data {
-        guard u.scheme == "https" else { throw erreur(tr("l'adresse doit commencer par https://", "the address must start with https://", "o endereço deve começar por https://", "la dirección debe empezar por https://", "die Adresse muss mit https:// beginnen")) }
+        guard u.scheme == "https" else { throw erreur(tr("l'adresse doit commencer par https://", "the address must start with https://", "o endereço deve começar por https://", "la dirección debe empezar por https://", "die Adresse muss mit https:// beginnen", "l'indirizzo deve iniziare con https://")) }
         var r = URLRequest(url: u, timeoutInterval: 30); r.setValue("TXT-INJECT", forHTTPHeaderField: "User-Agent")
         let (d, rep) = try await URLSession.shared.data(for: r)
-        guard let h = rep as? HTTPURLResponse, h.statusCode == 200 else { throw erreur(tr("le site a refusé la demande", "the site refused the request", "o site recusou o pedido", "el sitio ha rechazado la petición", "die Website hat die Anfrage abgelehnt")) }
+        guard let h = rep as? HTTPURLResponse, h.statusCode == 200 else { throw erreur(tr("le site a refusé la demande", "the site refused the request", "o site recusou o pedido", "el sitio ha rechazado la petición", "die Website hat die Anfrage abgelehnt", "il sito ha rifiutato la richiesta")) }
         return d
     }
     static func lire(_ t: TypeAuto, _ source: String) async throws -> DonneesAuto {
         let s = source.trimmingCharacters(in: .whitespaces)
-        guard !s.isEmpty else { throw erreur(t == .meteo ? tr("indique une ville", "enter a city", "indica uma cidade", "indica una ciudad", "Stadt angeben") : tr("indique une adresse", "enter an address", "indica um endereço", "indica una dirección", "Adresse angeben")) }
+        guard !s.isEmpty else { throw erreur(t == .meteo ? tr("indique une ville", "enter a city", "indica uma cidade", "indica una ciudad", "Stadt angeben", "indica una città") : tr("indique une adresse", "enter an address", "indica um endereço", "indica una dirección", "Adresse angeben", "indica un indirizzo")) }
         if t == .meteo { return .meteo(try await meteo(s)) }
         guard let u = URL(string: s) else { throw vide }
         let d = try await telecharger(u)
@@ -50,7 +50,7 @@ enum Auto {
         var g = URLComponents(string: "https://geocoding-api.open-meteo.com/v1/search")!
         g.queryItems = [.init(name: "name", value: ville), .init(name: "count", value: "1"), .init(name: "language", value: appLang.rawValue)]
         struct Lieux: Decodable { struct L: Decodable { let name: String, latitude: Double, longitude: Double }; let results: [L]? }
-        guard let l = try JSONDecoder().decode(Lieux.self, from: await telecharger(g.url!)).results?.first else { throw erreur(tr("ville introuvable", "city not found", "cidade não encontrada", "ciudad no encontrada", "Stadt nicht gefunden")) }
+        guard let l = try JSONDecoder().decode(Lieux.self, from: await telecharger(g.url!)).results?.first else { throw erreur(tr("ville introuvable", "city not found", "cidade não encontrada", "ciudad no encontrada", "Stadt nicht gefunden", "città non trovata")) }
         var c = URLComponents(string: "https://api.open-meteo.com/v1/forecast")!
         c.queryItems = [.init(name: "latitude", value: "\(l.latitude)"), .init(name: "longitude", value: "\(l.longitude)"), .init(name: "current", value: "temperature_2m,weather_code,wind_speed_10m"),
                         .init(name: "daily", value: "weather_code,temperature_2m_max,temperature_2m_min"), .init(name: "timezone", value: "auto"), .init(name: "forecast_days", value: "6")]
@@ -171,8 +171,8 @@ enum Auto {
             return pages(numero, titre(t), blocs, pied: "\(nom.prefix(30)) · \(heure)".replacingOccurrences(of: "·", with: "-"), liens: liens)
         case .meteo(let m):
             var r: [[Rang]] = [[(3, m.ville)], []]
-            r.append([(7, tr("Maintenant", "Now", "Agora", "Ahora", "Jetzt") + " : \(Int(m.maintenant.t.rounded())) C, " + ciel(m.maintenant.code).lowercased())])
-            r.append([(7, tr("Vent", "Wind", "Vento", "Viento", "Wind") + " : \(Int(m.maintenant.vent.rounded())) km/h")]); r.append([])
+            r.append([(7, tr("Maintenant", "Now", "Agora", "Ahora", "Jetzt", "Adesso") + " : \(Int(m.maintenant.t.rounded())) C, " + ciel(m.maintenant.code).lowercased())])
+            r.append([(7, tr("Vent", "Wind", "Vento", "Viento", "Wind", "Vento") + " : \(Int(m.maintenant.vent.rounded())) km/h")]); r.append([])
             r.append([(2, colonne("", 27) + colonne("Min", 5) + "Max")])
             let f = DateFormatter(); f.locale = Locale(identifier: "en_US_POSIX"); f.dateFormat = "yyyy-MM-dd"
             for j in m.jours {
@@ -190,24 +190,24 @@ enum Auto {
             let c = Calendar.current, h0 = c.date(bySettingHour: 20, minute: 40, second: 0, of: maintenant)!, h1 = c.date(bySettingHour: 22, minute: 0, second: 0, of: maintenant)!
             var vues = Set<String>()
             let soir = l.filter { $0.debut >= h0 && $0.debut < h1 && $0.fin.timeIntervalSince($0.debut) >= 2100 && vues.insert($0.chaine).inserted }
-            let b = tableau(tr("En ce moment", "On now", "Agora", "Ahora", "Jetzt"), direct) + tableau(tr("Ce soir", "Tonight", "Esta noite", "Esta noche", "Heute Abend"), soir)
+            let b = tableau(tr("En ce moment", "On now", "Agora", "Ahora", "Jetzt", "Ora in onda"), direct) + tableau(tr("Ce soir", "Tonight", "Esta noite", "Esta noche", "Heute Abend", "Stasera"), soir)
             return b.isEmpty ? [] : pages(numero, titre(t), b, pied: "XMLTV - \(heure)", liens: liens)
         }
     }
     /// Codes météo de l'OMM.
     static func ciel(_ c: Int) -> String {
         switch c {
-        case 0: return tr("Ensoleillé", "Clear", "Céu limpo", "Despejado", "Klar")
-        case 1, 2: return tr("Éclaircies", "Sunny spells", "Abertas", "Claros", "Heiter")
-        case 3: return tr("Couvert", "Overcast", "Encoberto", "Cubierto", "Bedeckt")
-        case 45, 48: return tr("Brouillard", "Fog", "Nevoeiro", "Niebla", "Nebel")
-        case 51...57: return tr("Bruine", "Drizzle", "Chuvisco", "Llovizna", "Sprühregen")
-        case 61, 63: return tr("Pluie", "Rain", "Chuva", "Lluvia", "Regen")
-        case 65: return tr("Forte pluie", "Heavy rain", "Chuva forte", "Lluvia fuerte", "Starkregen")
-        case 66, 67: return tr("Pluie verglaçante", "Freezing rain", "Chuva gelada", "Lluvia helada", "Gefr. Regen")
-        case 71...77, 85, 86: return tr("Neige", "Snow", "Neve", "Nieve", "Schnee")
-        case 80...82: return tr("Averses", "Showers", "Aguaceiros", "Chubascos", "Schauer")
-        case 95...99: return tr("Orages", "Thunderstorms", "Trovoada", "Tormentas", "Gewitter")
+        case 0: return tr("Ensoleillé", "Clear", "Céu limpo", "Despejado", "Klar", "Sereno")
+        case 1, 2: return tr("Éclaircies", "Sunny spells", "Abertas", "Claros", "Heiter", "Schiarite")
+        case 3: return tr("Couvert", "Overcast", "Encoberto", "Cubierto", "Bedeckt", "Coperto")
+        case 45, 48: return tr("Brouillard", "Fog", "Nevoeiro", "Niebla", "Nebel", "Nebbia")
+        case 51...57: return tr("Bruine", "Drizzle", "Chuvisco", "Llovizna", "Sprühregen", "Pioviggine")
+        case 61, 63: return tr("Pluie", "Rain", "Chuva", "Lluvia", "Regen", "Pioggia")
+        case 65: return tr("Forte pluie", "Heavy rain", "Chuva forte", "Lluvia fuerte", "Starkregen", "Pioggia forte")
+        case 66, 67: return tr("Pluie verglaçante", "Freezing rain", "Chuva gelada", "Lluvia helada", "Gefr. Regen", "Pioggia gelata")
+        case 71...77, 85, 86: return tr("Neige", "Snow", "Neve", "Nieve", "Schnee", "Neve")
+        case 80...82: return tr("Averses", "Showers", "Aguaceiros", "Chubascos", "Schauer", "Rovesci")
+        case 95...99: return tr("Orages", "Thunderstorms", "Trovoada", "Tormentas", "Gewitter", "Temporali")
         default: return "-"
         }
     }

@@ -146,7 +146,7 @@ class Service {
 const enTeteLu = (h) => ({ code: h[2] | ((h[3] & 7) << 4) | (h[4] << 8) | ((h[5] & 3) << 12), jeu: (((h[7] >> 1) & 1) << 2) | (((h[7] >> 2) & 1) << 1) | (h[7] >> 3) });
 
 // ---------- Dates, dans la langue choisie ----------
-const LOCALES = { fr: 'fr-FR', en: 'en-GB', pt: 'pt-PT', es: 'es-ES', de: 'de-DE' };
+const LOCALES = { fr: 'fr-FR', en: 'en-GB', pt: 'pt-PT', es: 'es-ES', de: 'de-DE', it: 'it-IT' };
 let langueDates = 'fr';
 const formats = {};
 const deux = (n) => String(n).padStart(2, '0');

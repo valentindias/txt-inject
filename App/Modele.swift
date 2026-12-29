@@ -7,7 +7,7 @@ import UniformTypeIdentifiers
 enum Onglet: Int, CaseIterable, Identifiable {
     case sortie = 1, editeur, teletexte, journal, parametres
     var id: Int { rawValue }
-    var titre: String { [tr("Sortie / Image", "Output / Picture", "Saída / Imagem", "Salida / Imagen", "Ausgabe / Bild"), tr("Éditeur", "Editor", "Editor", "Editor", "Editor"), tr("Télétexte", "Teletext", "Teletexto", "Teletexto", "Videotext"), tr("Journal", "Log", "Registo", "Registro", "Protokoll"), tr("Paramètres", "Settings", "Definições", "Ajustes", "Einstellungen")][rawValue - 1] }
+    var titre: String { [tr("Sortie / Image", "Output / Picture", "Saída / Imagem", "Salida / Imagen", "Ausgabe / Bild", "Uscita / Immagine"), tr("Éditeur", "Editor", "Editor", "Editor", "Editor", "Editor"), tr("Télétexte", "Teletext", "Teletexto", "Teletexto", "Videotext", "Teletext"), tr("Journal", "Log", "Registo", "Registro", "Protokoll", "Registro"), tr("Paramètres", "Settings", "Definições", "Ajustes", "Einstellungen", "Impostazioni")][rawValue - 1] }
     var couleur: Color { [TT.cyan, TT.green, TT.yellow, TT.magenta, TT.red][rawValue - 1] }
 }
 
@@ -15,12 +15,12 @@ enum Sortie: String, CaseIterable, Identifiable, Codable {
     case simulation, raspberry, blackmagic
     var id: String { rawValue }
     var nom: String {
-        switch self { case .simulation: tr("Simulation", "Simulation", "Simulação", "Simulación", "Simulation"); case .raspberry: "Raspberry Pi"; case .blackmagic: "UltraStudio Monitor 3G" }
+        switch self { case .simulation: tr("Simulation", "Simulation", "Simulação", "Simulación", "Simulation", "Simulazione"); case .raspberry: "Raspberry Pi"; case .blackmagic: "UltraStudio Monitor 3G" }
     }
     var detail: String {
         switch self {
-        case .simulation: tr("Aucun matériel · tout reste sur ce Mac", "No hardware · everything stays on this Mac", "Sem equipamento · tudo fica neste Mac", "Sin equipo · todo se queda en este Mac", "Keine Hardware · alles bleibt auf diesem Mac")
-        case .raspberry: tr("Composite PAL · Pi 1 à 4 et Zero · réseau (SSH)", "Composite PAL · Pi 1 to 4 and Zero · network (SSH)", "PAL composto · Pi 1 a 4 e Zero · rede (SSH)", "PAL compuesto · Pi 1 a 4 y Zero · red (SSH)", "Composite PAL · Pi 1 bis 4 und Zero · Netzwerk (SSH)")
+        case .simulation: tr("Aucun matériel · tout reste sur ce Mac", "No hardware · everything stays on this Mac", "Sem equipamento · tudo fica neste Mac", "Sin equipo · todo se queda en este Mac", "Keine Hardware · alles bleibt auf diesem Mac", "Nessun hardware · tutto resta su questo Mac")
+        case .raspberry: tr("Composite PAL · Pi 1 à 4 et Zero · réseau (SSH)", "Composite PAL · Pi 1 to 4 and Zero · network (SSH)", "PAL composto · Pi 1 a 4 e Zero · rede (SSH)", "PAL compuesto · Pi 1 a 4 y Zero · red (SSH)", "Composite PAL · Pi 1 bis 4 und Zero · Netzwerk (SSH)", "Composito PAL · Pi da 1 a 4 e Zero · rete (SSH)")
         case .blackmagic: "SDI PAL 625i · Thunderbolt 3"
         }
     }
@@ -28,7 +28,7 @@ enum Sortie: String, CaseIterable, Identifiable, Codable {
 
 enum SourceImage: String, CaseIterable, Codable {
     case barres, grille, noir, video, ndi
-    var nom: String { switch self { case .barres: tr("Mire à barres", "Colour bars", "Barras de cor", "Barras de color", "Farbbalken"); case .grille: tr("Grille", "Grid", "Grelha", "Rejilla", "Gitter"); case .noir: tr("Noir", "Black", "Preto", "Negro", "Schwarz"); case .video: tr("Fichier vidéo", "Video file", "Ficheiro de vídeo", "Archivo de vídeo", "Videodatei"); case .ndi: tr("Source NDI", "NDI source", "Fonte NDI", "Fuente NDI", "NDI-Quelle") } }
+    var nom: String { switch self { case .barres: tr("Mire à barres", "Colour bars", "Barras de cor", "Barras de color", "Farbbalken", "Barre di colore"); case .grille: tr("Grille", "Grid", "Grelha", "Rejilla", "Gitter", "Griglia"); case .noir: tr("Noir", "Black", "Preto", "Negro", "Schwarz", "Nero"); case .video: tr("Fichier vidéo", "Video file", "Ficheiro de vídeo", "Archivo de vídeo", "Videodatei", "File video"); case .ndi: tr("Source NDI", "NDI source", "Fonte NDI", "Fuente NDI", "NDI-Quelle", "Sorgente NDI") } }
 }
 
 /// Reçoit les paquets comme un téléviseur : attend le passage de la page demandée.
@@ -160,7 +160,7 @@ final class Modele: ObservableObject {
     init(session: URL? = nil) {
         fichierSession = session
         Emetteur.langue = appLang.locale
-        noter(tr("Bienvenue dans TXT-INJECT. Aucun matériel nécessaire : choisis « Simulation » puis DIFFUSER.", "Welcome to TXT-INJECT. No hardware needed: choose “Simulation”, then BROADCAST.", "Bem-vindo ao TXT-INJECT. Não é preciso equipamento: escolhe «Simulação» e depois EMITIR.", "Te damos la bienvenida a TXT-INJECT. No hace falta equipo: elige «Simulación» y luego EMITIR.", "Willkommen bei TXT-INJECT. Keine Hardware nötig: „Simulation“ wählen, dann SENDEN."))
+        noter(tr("Bienvenue dans TXT-INJECT. Aucun matériel nécessaire : choisis « Simulation » puis DIFFUSER.", "Welcome to TXT-INJECT. No hardware needed: choose “Simulation”, then BROADCAST.", "Bem-vindo ao TXT-INJECT. Não é preciso equipamento: escolhe «Simulação» e depois EMITIR.", "Te damos la bienvenida a TXT-INJECT. No hace falta equipo: elige «Simulación» y luego EMITIR.", "Willkommen bei TXT-INJECT. Keine Hardware nötig: „Simulation“ wählen, dann SENDEN.", "Benvenuto in TXT-INJECT. Non serve alcun hardware: scegli «Simulazione» e poi TRASMETTI."))
         let reprise = reprendreSession()
         if !reprise, let u = Bundle.main.url(forResource: "demo", withExtension: "tti") { charger(u, nom: "#demo") }
         let env = ProcessInfo.processInfo.environment            // pour les captures d'écran d'essai
@@ -204,8 +204,8 @@ final class Modele: ObservableObject {
     }
 
     /// Origine d'une page : nom de fichier, ou « Démo » / « Éditeur » dans la langue choisie.
-    func nomOrigine(_ o: String) -> String { o == "#auto" ? tr("Automatique", "Automatic", "Automático", "Automático", "Automatisch") : o == "#demo" ? tr("Démo", "Demo", "Demo", "Demo", "Demo") : o == "#editeur" ? tr("Éditeur", "Editor", "Editor", "Editor", "Editor")
-        : o.hasPrefix("#copie") ? tr("Copie de \(o.dropFirst(6))", "Copy of \(o.dropFirst(6))", "Cópia de \(o.dropFirst(6))", "Copia de \(o.dropFirst(6))", "Kopie von \(o.dropFirst(6))") : o }
+    func nomOrigine(_ o: String) -> String { o == "#auto" ? tr("Automatique", "Automatic", "Automático", "Automático", "Automatisch", "Automatico") : o == "#demo" ? tr("Démo", "Demo", "Demo", "Demo", "Demo", "Demo") : o == "#editeur" ? tr("Éditeur", "Editor", "Editor", "Editor", "Editor", "Editor")
+        : o.hasPrefix("#copie") ? tr("Copie de \(o.dropFirst(6))", "Copy of \(o.dropFirst(6))", "Cópia de \(o.dropFirst(6))", "Copia de \(o.dropFirst(6))", "Kopie von \(o.dropFirst(6))", "Copia di \(o.dropFirst(6))") : o }
 
     func noter(_ t: @autoclosure () -> String, erreur: Bool = false) {
         let choisie = appLang; var textes: [Lang: String] = [:]
@@ -234,15 +234,15 @@ final class Modele: ObservableObject {
                 .split(separator: " ").joined(separator: " ")
             if t.filter(\.isLetter).count >= 3 { return t }
         }
-        return tr("(sans texte)", "(no text)", "(sem texto)", "(sin texto)", "(ohne Text)")
+        return tr("(sans texte)", "(no text)", "(sem texto)", "(sin texto)", "(ohne Text)", "(senza testo)")
     }
 
     private func charger(_ u: URL, nom: String) {
         let s = Service()
-        do { try s.charger(u) } catch { noter(tr("\(nomOrigine(nom)) : fichier illisible ou format non pris en charge (.t42 ou .tti).", "\(nomOrigine(nom)): unreadable file or unsupported format (.t42 or .tti).", "\(nomOrigine(nom)): ficheiro ilegível ou formato não suportado (.t42 ou .tti).", "\(nomOrigine(nom)): archivo ilegible o formato no compatible (.t42 o .tti).", "\(nomOrigine(nom)): Datei unlesbar oder Format nicht unterstützt (.t42 oder .tti)."), erreur: true); return }
-        guard s.nombre > 0 else { noter(tr("\(nomOrigine(nom)) : aucune page trouvée.", "\(nomOrigine(nom)): no page found.", "\(nomOrigine(nom)): nenhuma página encontrada.", "\(nomOrigine(nom)): no se encontró ninguna página.", "\(nomOrigine(nom)): keine Seite gefunden."), erreur: true); return }
+        do { try s.charger(u) } catch { noter(tr("\(nomOrigine(nom)) : fichier illisible ou format non pris en charge (.t42 ou .tti).", "\(nomOrigine(nom)): unreadable file or unsupported format (.t42 or .tti).", "\(nomOrigine(nom)): ficheiro ilegível ou formato não suportado (.t42 ou .tti).", "\(nomOrigine(nom)): archivo ilegible o formato no compatible (.t42 o .tti).", "\(nomOrigine(nom)): Datei unlesbar oder Format nicht unterstützt (.t42 oder .tti).", "\(nomOrigine(nom)): file illeggibile o formato non supportato (.t42 o .tti)."), erreur: true); return }
+        guard s.nombre > 0 else { noter(tr("\(nomOrigine(nom)) : aucune page trouvée.", "\(nomOrigine(nom)): no page found.", "\(nomOrigine(nom)): nenhuma página encontrada.", "\(nomOrigine(nom)): no se encontró ninguna página.", "\(nomOrigine(nom)): keine Seite gefunden.", "\(nomOrigine(nom)): nessuna pagina trovata."), erreur: true); return }
         for (n, l) in s.pages { l.values.forEach(service.ajouter); origine[n] = nom }
-        noter(tr("\(nomOrigine(nom)) : \(s.pages.count) pages ajoutées.", "\(nomOrigine(nom)): \(s.pages.count) pages added.", "\(nomOrigine(nom)): \(s.pages.count) páginas adicionadas.", "\(nomOrigine(nom)): \(s.pages.count) páginas añadidas.", "\(nomOrigine(nom)): \(s.pages.count) Seiten hinzugefügt."))
+        noter(tr("\(nomOrigine(nom)) : \(s.pages.count) pages ajoutées.", "\(nomOrigine(nom)): \(s.pages.count) pages added.", "\(nomOrigine(nom)): \(s.pages.count) páginas adicionadas.", "\(nomOrigine(nom)): \(s.pages.count) páginas añadidas.", "\(nomOrigine(nom)): \(s.pages.count) Seiten hinzugefügt.", "\(nomOrigine(nom)): \(s.pages.count) pagine aggiunte."))
         if service.pages[page] == nil { aller(numeros.first ?? 0x100) }
         pagesChangees()
     }
@@ -251,24 +251,24 @@ final class Modele: ObservableObject {
         let p = NSOpenPanel()
         p.allowedContentTypes = ["t42", "tti"].compactMap { UTType(filenameExtension: $0) }
         p.allowsMultipleSelection = true
-        p.message = tr("Captures TXT-DIRECT (.t42, de préférence -squash) ou pages .tti", "TXT-DIRECT captures (.t42, preferably -squash) or .tti pages", "Capturas do TXT-DIRECT (.t42, de preferência -squash) ou páginas .tti", "Capturas de TXT-DIRECT (.t42, preferiblemente -squash) o páginas .tti", "TXT-DIRECT-Aufnahmen (.t42, möglichst -squash) oder .tti-Seiten")
+        p.message = tr("Captures TXT-DIRECT (.t42, de préférence -squash) ou pages .tti", "TXT-DIRECT captures (.t42, preferably -squash) or .tti pages", "Capturas do TXT-DIRECT (.t42, de preferência -squash) ou páginas .tti", "Capturas de TXT-DIRECT (.t42, preferiblemente -squash) o páginas .tti", "TXT-DIRECT-Aufnahmen (.t42, möglichst -squash) oder .tti-Seiten", "Catture TXT-DIRECT (.t42, preferibilmente -squash) o pagine .tti")
         if p.runModal() == .OK { p.urls.forEach { charger($0, nom: $0.lastPathComponent) } }
     }
 
     func enregistrer() {
         let p = NSSavePanel()
-        p.nameFieldStringValue = tr("mes-pages.tti", "my-pages.tti", "as-minhas-paginas.tti", "mis-paginas.tti", "meine-seiten.tti")
+        p.nameFieldStringValue = tr("mes-pages.tti", "my-pages.tti", "as-minhas-paginas.tti", "mis-paginas.tti", "meine-seiten.tti", "mie-pagine.tti")
         guard p.runModal() == .OK, let u = p.url else { return }
-        do { try service.exporterTTI().write(to: u, atomically: true, encoding: .utf8); noter(tr("Pages enregistrées : \(u.lastPathComponent)", "Pages saved: \(u.lastPathComponent)", "Páginas guardadas: \(u.lastPathComponent)", "Páginas guardadas: \(u.lastPathComponent)", "Seiten gesichert: \(u.lastPathComponent)")) }
-        catch { noter(tr("Enregistrement impossible : \(error.localizedDescription)", "Could not save: \(error.localizedDescription)", "Não foi possível guardar: \(error.localizedDescription)", "No se pudo guardar: \(error.localizedDescription)", "Sichern nicht möglich: \(error.localizedDescription)"), erreur: true) }
+        do { try service.exporterTTI().write(to: u, atomically: true, encoding: .utf8); noter(tr("Pages enregistrées : \(u.lastPathComponent)", "Pages saved: \(u.lastPathComponent)", "Páginas guardadas: \(u.lastPathComponent)", "Páginas guardadas: \(u.lastPathComponent)", "Seiten gesichert: \(u.lastPathComponent)", "Pagine salvate: \(u.lastPathComponent)")) }
+        catch { noter(tr("Enregistrement impossible : \(error.localizedDescription)", "Could not save: \(error.localizedDescription)", "Não foi possível guardar: \(error.localizedDescription)", "No se pudo guardar: \(error.localizedDescription)", "Sichern nicht möglich: \(error.localizedDescription)", "Impossibile salvare: \(error.localizedDescription)"), erreur: true) }
     }
 
     /// Retire toutes les pages, après confirmation.
     func toutRetirer() {
         let a = NSAlert(); a.alertStyle = .warning
-        a.messageText = tr("Retirer les \(numeros.count) pages ?", "Remove all \(numeros.count) pages?", "Retirar as \(numeros.count) páginas?", "¿Quitar las \(numeros.count) páginas?", "Alle \(numeros.count) Seiten entfernen?")
-        a.informativeText = tr("Les pages non enregistrées dans un fichier seront perdues.", "Pages not saved to a file will be lost.", "As páginas não guardadas num ficheiro serão perdidas.", "Las páginas no guardadas en un archivo se perderán.", "Nicht in einer Datei gesicherte Seiten gehen verloren.")
-        a.addButton(withTitle: tr("Annuler", "Cancel", "Cancelar", "Cancelar", "Abbrechen")); a.addButton(withTitle: tr("Retirer", "Remove", "Retirar", "Quitar", "Entfernen"))
+        a.messageText = tr("Retirer les \(numeros.count) pages ?", "Remove all \(numeros.count) pages?", "Retirar as \(numeros.count) páginas?", "¿Quitar las \(numeros.count) páginas?", "Alle \(numeros.count) Seiten entfernen?", "Rimuovere le \(numeros.count) pagine?")
+        a.informativeText = tr("Les pages non enregistrées dans un fichier seront perdues.", "Pages not saved to a file will be lost.", "As páginas não guardadas num ficheiro serão perdidas.", "Las páginas no guardadas en un archivo se perderán.", "Nicht in einer Datei gesicherte Seiten gehen verloren.", "Le pagine non salvate in un file andranno perse.")
+        a.addButton(withTitle: tr("Annuler", "Cancel", "Cancelar", "Cancelar", "Abbrechen", "Annulla")); a.addButton(withTitle: tr("Retirer", "Remove", "Retirar", "Quitar", "Entfernen", "Rimuovi"))
         if a.runModal() == .alertSecondButtonReturn { viderPages() }
     }
     func viderPages() {
@@ -282,7 +282,7 @@ final class Modele: ObservableObject {
     func retirer(_ n: Int) {
         if let t = pagesAuto.first(where: { $0.value == n })?.key { auto[t.rawValue].actif = false; pagesAuto[t] = nil; etatAuto[t] = nil }
         service.supprimer(n); exclues.remove(n); origine[n] = nil
-        noter(tr("Page \(Modele.nom(n)) retirée de la liste (le fichier d'origine n'est pas touché).", "Page \(Modele.nom(n)) removed from the list (the original file is untouched).", "Página \(Modele.nom(n)) retirada da lista (o ficheiro original não é alterado).", "Página \(Modele.nom(n)) quitada de la lista (el archivo original no se modifica).", "Seite \(Modele.nom(n)) aus der Liste entfernt (die Originaldatei bleibt unverändert)."))
+        noter(tr("Page \(Modele.nom(n)) retirée de la liste (le fichier d'origine n'est pas touché).", "Page \(Modele.nom(n)) removed from the list (the original file is untouched).", "Página \(Modele.nom(n)) retirada da lista (o ficheiro original não é alterado).", "Página \(Modele.nom(n)) quitada de la lista (el archivo original no se modifica).", "Seite \(Modele.nom(n)) aus der Liste entfernt (die Originaldatei bleibt unverändert).", "Pagina \(Modele.nom(n)) rimossa dall'elenco (il file originale non viene toccato)."))
         if n == page { aller(numeros.first ?? 0x100) }
         pagesChangees()
     }
@@ -335,8 +335,8 @@ final class Modele: ObservableObject {
         lecteur?.seek(to: .zero); lecteur?.play()
         let n = numeros.count - exclues.count
         noter(sortie == .simulation
-              ? tr("Diffusion simulée démarrée : \(n) pages, \(lignes) lignes par trame.", "Simulated broadcast started: \(n) pages, \(lignes) lines per field.", "Emissão simulada iniciada: \(n) páginas, \(lignes) linhas por campo.", "Emisión simulada iniciada: \(n) páginas, \(lignes) líneas por campo.", "Simulierte Sendung gestartet: \(n) Seiten, \(lignes) Zeilen pro Halbbild.")
-              : tr("Diffusion vers \(sortie.nom) : \(n) pages, \(lignes) lignes par trame.", "Broadcasting to \(sortie.nom): \(n) pages, \(lignes) lines per field.", "Emissão para \(sortie.nom): \(n) páginas, \(lignes) linhas por campo.", "Emisión hacia \(sortie.nom): \(n) páginas, \(lignes) líneas por campo.", "Sendung an \(sortie.nom): \(n) Seiten, \(lignes) Zeilen pro Halbbild."))
+              ? tr("Diffusion simulée démarrée : \(n) pages, \(lignes) lignes par trame.", "Simulated broadcast started: \(n) pages, \(lignes) lines per field.", "Emissão simulada iniciada: \(n) páginas, \(lignes) linhas por campo.", "Emisión simulada iniciada: \(n) páginas, \(lignes) líneas por campo.", "Simulierte Sendung gestartet: \(n) Seiten, \(lignes) Zeilen pro Halbbild.", "Trasmissione simulata avviata: \(n) pagine, \(lignes) righe per semiquadro.")
+              : tr("Diffusion vers \(sortie.nom) : \(n) pages, \(lignes) lignes par trame.", "Broadcasting to \(sortie.nom): \(n) pages, \(lignes) lines per field.", "Emissão para \(sortie.nom): \(n) páginas, \(lignes) linhas por campo.", "Emisión hacia \(sortie.nom): \(n) páginas, \(lignes) líneas por campo.", "Sendung an \(sortie.nom): \(n) Seiten, \(lignes) Zeilen pro Halbbild.", "Trasmissione verso \(sortie.nom): \(n) pagine, \(lignes) righe per semiquadro."))
         // mode commun : l'émission continue pendant l'ouverture d'un menu ou d'un choix de fichier
         let h = Timer(timeInterval: 0.1, repeats: true) { [weak self] _ in MainActor.assumeIsolated { self?.avancer() } }
         RunLoop.main.add(h, forMode: .common); horlogeDiffusion = h
@@ -347,10 +347,10 @@ final class Modele: ObservableObject {
         horlogeDiffusion?.invalidate(); horlogeDiffusion = nil
         enDiffusion = false; enLiaison = false; emetteur = nil; vbi = nil
         liaison?.fermer(); liaison = nil
-        if let a = antenne { if a.retards > 0 { let r = a.retards; noter(tr("\(r) images en retard pendant la diffusion.", "\(r) late frames during the broadcast.", "\(r) imagens atrasadas durante a emissão.", "\(r) imágenes con retraso durante la emisión.", "\(r) verspätete Bilder während der Sendung."), erreur: true) }; a.fermer(); antenne = nil }
+        if let a = antenne { if a.retards > 0 { let r = a.retards; noter(tr("\(r) images en retard pendant la diffusion.", "\(r) late frames during the broadcast.", "\(r) imagens atrasadas durante a emissão.", "\(r) imágenes con retraso durante la emisión.", "\(r) verspätete Bilder während der Sendung.", "\(r) fotogrammi in ritardo durante la trasmissione."), erreur: true) }; a.fermer(); antenne = nil }
         lecteur?.pause()
         let d = Modele.duree(Date().timeIntervalSince(debut))
-        noter(tr("Diffusion arrêtée après \(d).", "Broadcast stopped after \(d).", "Emissão parada após \(d).", "Emisión detenida tras \(d).", "Sendung nach \(d) gestoppt."))
+        noter(tr("Diffusion arrêtée après \(d).", "Broadcast stopped after \(d).", "Emissão parada após \(d).", "Emisión detenida tras \(d).", "Sendung nach \(d) gestoppt.", "Trasmissione terminata dopo \(d)."))
         version += 1
     }
     private func echec(_ raison: @autoclosure () -> String) {
@@ -364,7 +364,7 @@ final class Modele: ObservableObject {
         case .prete:
             enLiaison = false; debut = Date(); trames = 0         // le rythme part de la connexion
             let n = retenirModele(liaison)
-            noter(tr("\(n) connecté.", "\(n) connected.", "\(n) ligado.", "\(n) conectado.", "\(n) verbunden."))
+            noter(tr("\(n) connecté.", "\(n) connected.", "\(n) ligado.", "\(n) conectado.", "\(n) verbunden.", "\(n) connesso."))
         case .finie(let r): arreter(); echec(r)
         }
     }
@@ -376,11 +376,11 @@ final class Modele: ObservableObject {
     }
     /// Vérifie la connexion au Pi sans rien diffuser.
     func essayerPi() {
-        guard LiaisonPi.valide(adressePi) else { essaiPi = tr("Adresse attendue : utilisateur@adresse", "Expected: user@address", "Formato: utilizador@endereço", "Formato: usuario@dirección", "Erwartet: benutzer@adresse"); return }
-        essaiPi = tr("Essai…", "Testing…", "A testar…", "Probando…", "Test läuft…")
+        guard LiaisonPi.valide(adressePi) else { essaiPi = tr("Adresse attendue : utilisateur@adresse", "Expected: user@address", "Formato: utilizador@endereço", "Formato: usuario@dirección", "Erwartet: benutzer@adresse", "Indirizzo atteso: utente@indirizzo"); return }
+        essaiPi = tr("Essai…", "Testing…", "A testar…", "Probando…", "Test läuft…", "Prova in corso…")
         essaiLiaison = LiaisonPi(adressePi, essai: true) { [weak self] e in Task { @MainActor in
             guard let m = self else { return }
-            if case .finie(let r) = e { m.essaiPi = r } else { let n = m.retenirModele(m.essaiLiaison); m.essaiPi = tr("\(n) : prêt.", "\(n): ready.", "\(n): pronto.", "\(n): listo.", "\(n): bereit.") }
+            if case .finie(let r) = e { m.essaiPi = r } else { let n = m.retenirModele(m.essaiLiaison); m.essaiPi = tr("\(n) : prêt.", "\(n): ready.", "\(n): pronto.", "\(n): listo.", "\(n): bereit.", "\(n): pronto.") }
             m.essaiLiaison = nil
         } }
     }
@@ -489,7 +489,7 @@ final class Modele: ObservableObject {
         infoEditeur = ""; couleurPinceau = i
         guard outil == .curseur else { return }
         if Pinceau.mot(rangee(curseur.r), curseur.c) != nil { colorier(de: curseur, a: curseur) }
-        else { infoEditeur = tr("Couleur prête : tape ton texte", "Colour ready: type your text", "Cor pronta: escreve o texto", "Color listo: escribe el texto", "Farbe bereit: Text eintippen") }
+        else { infoEditeur = tr("Couleur prête : tape ton texte", "Colour ready: type your text", "Cor pronta: escreve o texto", "Color listo: escribe el texto", "Farbe bereit: Text eintippen", "Colore pronto: digita il testo") }
     }
     /// Frappe au clavier, dans la couleur de la palette.
     func taper(_ octets: [UInt8]) {
@@ -505,7 +505,7 @@ final class Modele: ObservableObject {
         outil = .curseur
         let r = curseur.r
         guard let x = Pinceau.effet(rangee(r), colonne: curseur.c, o) else {
-            infoEditeur = tr("Ligne pleine : pas de case libre pour l'effet", "Row full: no free cell for the effect", "Linha cheia: sem célula livre para o efeito", "Línea llena: no hay celda libre para el efecto", "Zeile voll: keine freie Zelle für den Effekt"); return
+            infoEditeur = tr("Ligne pleine : pas de case libre pour l'effet", "Row full: no free cell for the effect", "Linha cheia: sem célula livre para o efeito", "Línea llena: no hay celda libre para el efecto", "Zeile voll: keine freie Zelle für den Effekt", "Riga piena: nessuna casella libera per l'effetto"); return
         }
         modifier { $0.rangees[r] = x.ligne.map(parite) }
         curseur.c = min(39, curseur.c + x.decalage)
@@ -527,12 +527,12 @@ final class Modele: ObservableObject {
     var aideEditeur: String {
         if !infoEditeur.isEmpty { return infoEditeur }
         switch outil {
-        case .curseur: return tr("Clique une case, choisis une couleur, puis tape", "Click a cell, pick a colour, then type", "Clica numa célula, escolhe uma cor e escreve", "Haz clic en una celda, elige un color y escribe", "Zelle anklicken, Farbe wählen, dann tippen")
-        case .texte: return tr("Clique ou glisse pour peindre ; clique un mot pour le recolorer", "Click or drag to paint; click a word to recolour it", "Clica ou arrasta para pintar; clica numa palavra: muda a cor", "Clic o arrastra para pintar; clic en palabra: cambia su color", "Klicken oder ziehen zum Malen; Wort anklicken zum Umfärben")
-        case .fond: return tr("Clique une ligne pour colorier son fond", "Click a row to colour its background", "Clica numa linha para colorir o fundo", "Haz clic en una línea para colorear su fondo", "Zeile anklicken, um den Hintergrund zu färben")
-        case .ecrit: return tr("Écris ton texte en bas, puis clique où le poser", "Type your text below, then click where to place it", "Escreve o texto em baixo e clica onde o colocar", "Escribe el texto abajo y haz clic donde ponerlo", "Unten Text eingeben, dann Position anklicken")
-        case .image: return tr("Choisis une image en bas à droite", "Choose a picture at the bottom right", "Escolhe uma imagem em baixo à direita", "Elige una imagen abajo a la derecha", "Unten rechts ein Bild wählen")
-        case .gomme: return tr("Clique ou glisse pour effacer textes et dessins", "Click or drag to erase text and drawings", "Clica ou arrasta para apagar textos e desenhos", "Clic o arrastra para borrar textos y dibujos", "Klicken oder ziehen löscht Texte und Zeichnungen")
+        case .curseur: return tr("Clique une case, choisis une couleur, puis tape", "Click a cell, pick a colour, then type", "Clica numa célula, escolhe uma cor e escreve", "Haz clic en una celda, elige un color y escribe", "Zelle anklicken, Farbe wählen, dann tippen", "Clicca una casella, scegli un colore e poi digita")
+        case .texte: return tr("Clique ou glisse pour peindre ; clique un mot pour le recolorer", "Click or drag to paint; click a word to recolour it", "Clica ou arrasta para pintar; clica numa palavra: muda a cor", "Clic o arrastra para pintar; clic en palabra: cambia su color", "Klicken oder ziehen zum Malen; Wort anklicken zum Umfärben", "Clicca o trascina per dipingere; clicca una parola per ricolorarla")
+        case .fond: return tr("Clique une ligne pour colorier son fond", "Click a row to colour its background", "Clica numa linha para colorir o fundo", "Haz clic en una línea para colorear su fondo", "Zeile anklicken, um den Hintergrund zu färben", "Clicca una riga per colorarne lo sfondo")
+        case .ecrit: return tr("Écris ton texte en bas, puis clique où le poser", "Type your text below, then click where to place it", "Escreve o texto em baixo e clica onde o colocar", "Escribe el texto abajo y haz clic donde ponerlo", "Unten Text eingeben, dann Position anklicken", "Scrivi il testo in basso, poi clicca dove inserirlo")
+        case .image: return tr("Choisis une image en bas à droite", "Choose a picture at the bottom right", "Escolhe uma imagem em baixo à direita", "Elige una imagen abajo a la derecha", "Unten rechts ein Bild wählen", "Scegli un'immagine in basso a destra")
+        case .gomme: return tr("Clique ou glisse pour effacer textes et dessins", "Click or drag to erase text and drawings", "Clica ou arrasta para apagar textos e desenhos", "Clic o arrastra para borrar textos y dibujos", "Klicken oder ziehen löscht Texte und Zeichnungen", "Clicca o trascina per cancellare testi e disegni")
         }
     }
 
@@ -544,7 +544,7 @@ final class Modele: ObservableObject {
     /// Pose le texte, ou déplace celui qui vient d'être posé.
     func poserTexte(_ p: (r: Int, c: Int)) {
         guard !texte.trimmingCharacters(in: .whitespaces).isEmpty else {
-            infoEditeur = tr("Écris d'abord ton texte en bas à droite", "First type your text at the bottom right", "Escreve primeiro o texto em baixo à direita", "Escribe primero el texto abajo a la derecha", "Erst unten rechts den Text eingeben"); return
+            infoEditeur = tr("Écris d'abord ton texte en bas à droite", "First type your text at the bottom right", "Escreve primeiro o texto em baixo à direita", "Escribe primero el texto abajo a la derecha", "Erst unten rechts den Text eingeben", "Scrivi prima il testo in basso a destra"); return
         }
         guard let d = pose?.depart ?? courante else { return }
         if pose == nil { annulations.append(d); if annulations.count > 200 { annulations.removeFirst() }; peutAnnuler = true }
@@ -562,26 +562,26 @@ final class Modele: ObservableObject {
             guard let r = ImageTeletexte.reduire(image, g) else { return }
             for (n, l) in ImageTeletexte.poser(r, g, rangees: q.rangees, r: t.r, c: t.c) { q.rangees[n] = l.map(parite) }
             poser(q)
-            infoEditeur = tr("Glisse pour déplacer ; Entrée pour terminer", "Drag to move; Enter to finish", "Arrasta para mover; Enter para terminar", "Arrastra para mover; Intro para terminar", "Ziehen zum Verschieben; Enter zum Beenden")
+            infoEditeur = tr("Glisse pour déplacer ; Entrée pour terminer", "Drag to move; Enter to finish", "Arrasta para mover; Enter para terminar", "Arrastra para mover; Intro para terminar", "Ziehen zum Verschieben; Enter zum Beenden", "Trascina per spostare; Invio per terminare")
             return
         }
         let x = Ecriture.poser(texte, taille: taille, couleur: couleurPinceau, rangees: q.rangees, r: t.r, c: t.c, jeu: q.jeu)
         for (n, l) in x.rangees { q.rangees[n] = l.map(parite) }
         poser(q)
-        infoEditeur = x.complet ? tr("Glisse pour déplacer ; Entrée pour terminer", "Drag to move; Enter to finish", "Arrasta para mover; Enter para terminar", "Arrastra para mover; Intro para terminar", "Ziehen zum Verschieben; Enter zum Beenden")
-            : tr("Tout ne tient pas : monte le texte ou réduis la taille", "It does not all fit: move the text up or choose a smaller size", "Não cabe tudo: sobe o texto ou reduz o tamanho", "No cabe todo: sube el texto o reduce el tamaño", "Passt nicht ganz: Text höher setzen oder kleiner wählen")
+        infoEditeur = x.complet ? tr("Glisse pour déplacer ; Entrée pour terminer", "Drag to move; Enter to finish", "Arrasta para mover; Enter para terminar", "Arrastra para mover; Intro para terminar", "Ziehen zum Verschieben; Enter zum Beenden", "Trascina per spostare; Invio per terminare")
+            : tr("Tout ne tient pas : monte le texte ou réduis la taille", "It does not all fit: move the text up or choose a smaller size", "Não cabe tudo: sobe o texto ou reduz o tamanho", "No cabe todo: sube el texto o reduce el tamaño", "Passt nicht ganz: Text höher setzen oder kleiner wählen", "Non ci sta tutto: alza il testo o riduci la dimensione")
     }
     func ouvrirImage() {
         let p = NSOpenPanel(); p.allowedContentTypes = [.image]
-        p.message = tr("Image à transformer en mosaïque de télétexte", "Picture to turn into a teletext mosaic", "Imagem a transformar em mosaico de teletexto", "Imagen que se convertirá en mosaico de teletexto", "Bild, das in ein Videotext-Mosaik verwandelt wird")
+        p.message = tr("Image à transformer en mosaïque de télétexte", "Picture to turn into a teletext mosaic", "Imagem a transformar em mosaico de teletexto", "Imagen que se convertirá en mosaico de teletexto", "Bild, das in ein Videotext-Mosaik verwandelt wird", "Immagine da trasformare in mosaico teletext")
         if p.runModal() == .OK, let u = p.url { poserImage(u) }
     }
     /// Place l'image au milieu de la page affichée ; remplace celle qui est en cours de réglage.
     func poserImage(_ u: URL) {
         guard courante != nil else { return }
         guard let i = ImageTeletexte.lire(u) else {
-            noter(tr("\(u.lastPathComponent) : image illisible.", "\(u.lastPathComponent): unreadable picture.", "\(u.lastPathComponent): imagem ilegível.", "\(u.lastPathComponent): imagen ilegible.", "\(u.lastPathComponent): Bild nicht lesbar."), erreur: true)
-            infoEditeur = tr("Image illisible", "Unreadable picture", "Imagem ilegível", "Imagen ilegible", "Bild nicht lesbar"); return
+            noter(tr("\(u.lastPathComponent) : image illisible.", "\(u.lastPathComponent): unreadable picture.", "\(u.lastPathComponent): imagem ilegível.", "\(u.lastPathComponent): imagen ilegible.", "\(u.lastPathComponent): Bild nicht lesbar.", "\(u.lastPathComponent): immagine illeggibile."), erreur: true)
+            infoEditeur = tr("Image illisible", "Unreadable picture", "Imagem ilegível", "Imagen ilegible", "Bild nicht lesbar", "Immagine illeggibile"); return
         }
         if outil != .image { outil = .image; if couleurPinceau == 0 { couleurPinceau = 7 } }
         image = i; nomImage = u.lastPathComponent
@@ -630,7 +630,7 @@ final class Modele: ObservableObject {
             var q = t.depart
             for (r, cases) in t.cases { if let l = t.depart.rangees[r] { q.rangees[r] = Pinceau.gommer(l.map { $0 & 0x7F }, rangee: r, colonnes: Set(cases.keys))?.map(parite) } }
             poser(q)
-            infoEditeur = q.rangees == t.depart.rangees ? "" : tr("Effacé", "Erased", "Apagado", "Borrado", "Gelöscht")
+            infoEditeur = q.rangees == t.depart.rangees ? "" : tr("Effacé", "Erased", "Apagado", "Borrado", "Gelöscht", "Cancellato")
             return
         }
         var q = t.depart, exact = true
@@ -640,7 +640,7 @@ final class Modele: ObservableObject {
             } else { exact = false }
         }
         poser(q)
-        infoEditeur = exact ? (couleurPinceau == 0 ? tr("Effacé", "Erased", "Apagado", "Borrado", "Gelöscht") : tr("Peint", "Painted", "Pintado", "Pintado", "Gemalt")) : tr("Peint au plus proche : il manque une case pour un code couleur", "Painted as closely as possible: no cell left for a colour code", "Pintado o mais próximo possível: falta uma célula para um código de cor", "Pintado lo más parecido posible: falta una celda para un código de color", "So genau wie möglich gemalt: Eine Zelle für einen Farbcode fehlt")
+        infoEditeur = exact ? (couleurPinceau == 0 ? tr("Effacé", "Erased", "Apagado", "Borrado", "Gelöscht", "Cancellato") : tr("Peint", "Painted", "Pintado", "Pintado", "Gemalt", "Dipinto")) : tr("Peint au plus proche : il manque une case pour un code couleur", "Painted as closely as possible: no cell left for a colour code", "Pintado o mais próximo possível: falta uma célula para um código de cor", "Pintado lo más parecido posible: falta una celda para un código de color", "So genau wie möglich gemalt: Eine Zelle für einen Farbcode fehlt", "Dipinto nel punto più vicino: manca una casella per un codice colore")
     }
     func finirTrait() {
         if let t = trait, t.depart.rangees == courante?.rangees { annulations.removeLast(); peutAnnuler = !annulations.isEmpty }
@@ -650,7 +650,7 @@ final class Modele: ObservableObject {
     /// Recolore des mots ou des fonds de ligne, d'une case à une autre.
     func colorier(de a: (r: Int, c: Int), a b: (r: Int, c: Int)) {
         guard let p = courante, outil == .texte || outil == .fond || outil == .curseur else { return }
-        if outil == .texte, couleurPinceau == 0 { infoEditeur = tr("Le noir efface les dessins, pas le texte", "Black erases drawings, not text", "O preto apaga os desenhos, não o texto", "El negro borra los dibujos, no el texto", "Schwarz löscht Zeichnungen, nicht den Text"); return }
+        if outil == .texte, couleurPinceau == 0 { infoEditeur = tr("Le noir efface les dessins, pas le texte", "Black erases drawings, not text", "O preto apaga os desenhos, não o texto", "El negro borra los dibujos, no el texto", "Schwarz löscht Zeichnungen, nicht den Text", "Il nero cancella i disegni, non il testo"); return }
         var rangees = Set(min(a.r, b.r)...max(a.r, b.r))
         // la moitié basse d'un texte double hauteur appartient à la ligne du dessus
         for r in rangees where r > 1 && r < 24 && p.rangees[r - 1]?.contains(where: { $0 & 0x7F == 0x0D }) == true { rangees.remove(r); rangees.insert(r - 1) }
@@ -676,9 +676,9 @@ final class Modele: ObservableObject {
             if l != depart { neuves[r] = l.map(parite) }
         }
         if !neuves.isEmpty { modifier { $0.rangees.merge(neuves) { $1 } } }
-        infoEditeur = !vu ? tr("Rien à colorier ici : clique sur un mot", "Nothing to colour here: click a word", "Nada para colorir aqui: clica numa palavra", "Nada que colorear aquí: haz clic en una palabra", "Hier gibt es nichts zu färben: Wort anklicken")
-            : refus > 0 ? tr("Pas de case libre pour la couleur : ajoute un espace avant", "No free cell for the colour: add a space before it", "Sem célula livre para a cor: acrescenta um espaço antes", "No hay celda libre para el color: añade un espacio delante", "Keine freie Zelle für die Farbe: Leerzeichen davor einfügen")
-            : decale ? tr("Colorié ; texte décalé pour loger la couleur", "Coloured; text shifted to fit the colour", "Colorido; texto deslocado para caber a cor", "Coloreado; texto desplazado para alojar el color", "Gefärbt; Text für die Farbe verschoben") : neuves.isEmpty ? tr("Déjà de cette couleur", "Already this colour", "Já tem esta cor", "Ya tiene este color", "Hat schon diese Farbe") : tr("Colorié", "Coloured", "Colorido", "Coloreado", "Gefärbt")
+        infoEditeur = !vu ? tr("Rien à colorier ici : clique sur un mot", "Nothing to colour here: click a word", "Nada para colorir aqui: clica numa palavra", "Nada que colorear aquí: haz clic en una palabra", "Hier gibt es nichts zu färben: Wort anklicken", "Niente da colorare qui: clicca su una parola")
+            : refus > 0 ? tr("Pas de case libre pour la couleur : ajoute un espace avant", "No free cell for the colour: add a space before it", "Sem célula livre para a cor: acrescenta um espaço antes", "No hay celda libre para el color: añade un espacio delante", "Keine freie Zelle für die Farbe: Leerzeichen davor einfügen", "Nessuna casella libera per il colore: aggiungi uno spazio prima")
+            : decale ? tr("Colorié ; texte décalé pour loger la couleur", "Coloured; text shifted to fit the colour", "Colorido; texto deslocado para caber a cor", "Coloreado; texto desplazado para alojar el color", "Gefärbt; Text für die Farbe verschoben", "Colorato; testo spostato per fare posto al colore") : neuves.isEmpty ? tr("Déjà de cette couleur", "Already this colour", "Já tem esta cor", "Ya tiene este color", "Hat schon diese Farbe", "Già di questo colore") : tr("Colorié", "Coloured", "Colorido", "Coloreado", "Gefärbt", "Colorato")
     }
 
     /// Premier numéro libre après la page affichée, proposé à la création.
@@ -694,9 +694,9 @@ final class Modele: ObservableObject {
     /// Numéro saisi s'il est utilisable (100 à 899 et libre), sinon la raison.
     var numeroChoisi: (numero: Int?, refus: String) {
         guard numeroVoulu.count == 3, numeroVoulu.allSatisfy({ $0.isASCII && $0.isNumber }), let n = Int(numeroVoulu, radix: 16), (0x100...0x899).contains(n) else {
-            return (nil, tr("Choisis un numéro de 100 à 899.", "Choose a number from 100 to 899.", "Escolhe um número de 100 a 899.", "Elige un número de 100 a 899.", "Nummer von 100 bis 899 wählen."))
+            return (nil, tr("Choisis un numéro de 100 à 899.", "Choose a number from 100 to 899.", "Escolhe um número de 100 a 899.", "Elige un número de 100 a 899.", "Nummer von 100 bis 899 wählen.", "Scegli un numero da 100 a 899."))
         }
-        return service.pages[n] == nil ? (n, "") : (nil, tr("La page \(numeroVoulu) existe déjà.", "Page \(numeroVoulu) already exists.", "A página \(numeroVoulu) já existe.", "La página \(numeroVoulu) ya existe.", "Seite \(numeroVoulu) gibt es schon."))
+        return service.pages[n] == nil ? (n, "") : (nil, tr("La page \(numeroVoulu) existe déjà.", "Page \(numeroVoulu) already exists.", "A página \(numeroVoulu) já existe.", "La página \(numeroVoulu) ya existe.", "Seite \(numeroVoulu) gibt es schon.", "La pagina \(numeroVoulu) esiste già."))
     }
     func validerCreation() {
         guard let c = creation, let n = numeroChoisi.numero else { return }
@@ -706,7 +706,7 @@ final class Modele: ObservableObject {
         guard service.pages[n] == nil else { return }
         service.ajouter(SousPage(numero: n, jeu: appLang.jeu)); origine[n] = "#editeur"
         aller(n); pagesChangees()
-        noter(tr("Page \(Modele.nom(n)) créée.", "Page \(Modele.nom(n)) created.", "Página \(Modele.nom(n)) criada.", "Página \(Modele.nom(n)) creada.", "Seite \(Modele.nom(n)) angelegt."))
+        noter(tr("Page \(Modele.nom(n)) créée.", "Page \(Modele.nom(n)) created.", "Página \(Modele.nom(n)) criada.", "Página \(Modele.nom(n)) creada.", "Seite \(Modele.nom(n)) angelegt.", "Pagina \(Modele.nom(n)) creata."))
     }
     /// Copie toutes les sous-pages, avec leurs couleurs et leurs liens Fastext.
     func dupliquerPage(vers n: Int) {
@@ -730,7 +730,7 @@ final class Modele: ObservableObject {
         }
         origine[n] = "#copie" + Modele.nom(source)
         aller(n, sous: i); pagesChangees()
-        noter(tr("Page \(Modele.nom(source)) dupliquée en \(Modele.nom(n)).", "Page \(Modele.nom(source)) duplicated as \(Modele.nom(n)).", "Página \(Modele.nom(source)) duplicada como \(Modele.nom(n)).", "Página \(Modele.nom(source)) duplicada como \(Modele.nom(n)).", "Seite \(Modele.nom(source)) als \(Modele.nom(n)) dupliziert."))
+        noter(tr("Page \(Modele.nom(source)) dupliquée en \(Modele.nom(n)).", "Page \(Modele.nom(source)) duplicated as \(Modele.nom(n)).", "Página \(Modele.nom(source)) duplicada como \(Modele.nom(n)).", "Página \(Modele.nom(source)) duplicada como \(Modele.nom(n)).", "Seite \(Modele.nom(source)) als \(Modele.nom(n)) dupliziert.", "Pagina \(Modele.nom(source)) duplicata in \(Modele.nom(n))."))
     }
     func nouvelleSousPage() {
         let l = sous(page); guard var p = l.last else { return }
@@ -770,7 +770,7 @@ final class Modele: ObservableObject {
         lireLiens()
     }
     private func nomLien(_ n: Int) -> String {
-        if n == 0x100 { return tr("Accueil", "Home", "Início", "Inicio", "Start") }
+        if n == 0x100 { return tr("Accueil", "Home", "Início", "Inicio", "Start", "Home") }
         guard !sous(n).isEmpty else { return Modele.nom(n) }
         let t = titre(n).replacingOccurrences(of: " [0-9]+/[0-9]+$", with: "", options: .regularExpression)
         return t.hasPrefix("(") ? Modele.nom(n) : t
@@ -871,7 +871,7 @@ final class Modele: ObservableObject {
         }
         lecteur = l; nomVideo = u.lastPathComponent; source = .video; majImage()
         if enDiffusion { l.play() }
-        noter(tr("Vidéo choisie : \(nomVideo)", "Video chosen: \(nomVideo)", "Vídeo escolhido: \(nomVideo)", "Vídeo elegido: \(nomVideo)", "Video gewählt: \(nomVideo)"))
+        noter(tr("Vidéo choisie : \(nomVideo)", "Video chosen: \(nomVideo)", "Vídeo escolhido: \(nomVideo)", "Vídeo elegido: \(nomVideo)", "Video gewählt: \(nomVideo)", "Video scelto: \(nomVideo)"))
     }
 
     // MARK: Sous-titres
@@ -882,16 +882,16 @@ final class Modele: ObservableObject {
     }
     func lireSRT(_ u: URL) {
         guard let d = try? Data(contentsOf: u), let t = String(data: d, encoding: .utf8) ?? String(data: d, encoding: .windowsCP1252) else {
-            noter(tr("Sous-titres illisibles.", "Unreadable subtitles.", "Legendas ilegíveis.", "Subtítulos ilegibles.", "Untertitel nicht lesbar."), erreur: true); return
+            noter(tr("Sous-titres illisibles.", "Unreadable subtitles.", "Legendas ilegíveis.", "Subtítulos ilegibles.", "Untertitel nicht lesbar.", "Sottotitoli illeggibili."), erreur: true); return
         }
         sousTitres = Modele.analyserSRT(t)
-        guard !sousTitres.isEmpty else { nomSRT = ""; noter(tr("\(u.lastPathComponent) : aucun sous-titre trouvé.", "\(u.lastPathComponent): no subtitle found.", "\(u.lastPathComponent): nenhuma legenda encontrada.", "\(u.lastPathComponent): no se encontró ningún subtítulo.", "\(u.lastPathComponent): keine Untertitel gefunden."), erreur: true); return }
+        guard !sousTitres.isEmpty else { nomSRT = ""; noter(tr("\(u.lastPathComponent) : aucun sous-titre trouvé.", "\(u.lastPathComponent): no subtitle found.", "\(u.lastPathComponent): nenhuma legenda encontrada.", "\(u.lastPathComponent): no se encontró ningún subtítulo.", "\(u.lastPathComponent): keine Untertitel gefunden.", "\(u.lastPathComponent): nessun sottotitolo trovato."), erreur: true); return }
         nomSRT = u.lastPathComponent
         var p = SousPage(numero: 0x888); p.jeu = jeuPour(t, defaut: appLang.jeu); p.options = 0b10                  // C6 : sous-titres
         p.rangees[24] = ligne([])
         service.supprimer(0x888); service.ajouter(p); origine[0x888] = nomSRT; sousTitreAffiche = nil
         pagesChangees()
-        noter(tr("\(nomSRT) : \(sousTitres.count) sous-titres, page 888.", "\(nomSRT): \(sousTitres.count) subtitles, page 888.", "\(nomSRT): \(sousTitres.count) legendas, página 888.", "\(nomSRT): \(sousTitres.count) subtítulos, página 888.", "\(nomSRT): \(sousTitres.count) Untertitel, Seite 888."))
+        noter(tr("\(nomSRT) : \(sousTitres.count) sous-titres, page 888.", "\(nomSRT): \(sousTitres.count) subtitles, page 888.", "\(nomSRT): \(sousTitres.count) legendas, página 888.", "\(nomSRT): \(sousTitres.count) subtítulos, página 888.", "\(nomSRT): \(sousTitres.count) Untertitel, Seite 888.", "\(nomSRT): \(sousTitres.count) sottotitoli, pagina 888."))
     }
     static func analyserSRT(_ t: String) -> [SousTitre] {
         func s(_ x: Substring) -> Double? {
@@ -942,7 +942,7 @@ final class Modele: ObservableObject {
             let du = tout || essaiAuto[t].map { Date().timeIntervalSince($0) > (donneesAuto[t] == nil ? 60 : t.delai * 60) } ?? true
             if du, !enCours.contains(t) {
                 enCours.insert(t); essaiAuto[t] = Date()
-                if donneesAuto[t] == nil { etatAuto[t] = (tr("chargement…", "loading…", "a carregar…", "cargando…", "wird geladen…"), false) }
+                if donneesAuto[t] == nil { etatAuto[t] = (tr("chargement…", "loading…", "a carregar…", "cargando…", "wird geladen…", "caricamento…"), false) }
                 Task { [weak self] in
                     let r: Result<DonneesAuto, Error>
                     do { r = .success(try await Task.detached { try await Auto.lire(t, c.source) }.value) } catch { r = .failure(error) }
@@ -973,11 +973,11 @@ final class Modele: ObservableObject {
         guard let d = donneesAuto[t] else { return }
         let c = auto[t.rawValue]
         guard c.numero.count == 3, c.numero.allSatisfy({ $0.isASCII && $0.isNumber }), let n = Int(c.numero, radix: 16), (0x100...0x899).contains(n) else {
-            etatAuto[t] = (tr("numéro de 100 à 899", "number from 100 to 899", "número de 100 a 899", "número de 100 a 899", "Nummer von 100 bis 899"), true); return
+            etatAuto[t] = (tr("numéro de 100 à 899", "number from 100 to 899", "número de 100 a 899", "número de 100 a 899", "Nummer von 100 bis 899", "numero da 100 a 899"), true); return
         }
         if let a = pagesAuto[t], a != n { enleverAuto(t) }
         if service.pages[n] != nil, origine[n] != "#auto" || pagesAuto.contains(where: { $0.key != t && $0.value == n }) {
-            etatAuto[t] = (tr("la page \(c.numero) est déjà prise", "page \(c.numero) is already used", "a página \(c.numero) já está ocupada", "la página \(c.numero) ya está ocupada", "Seite \(c.numero) ist schon belegt"), true); return
+            etatAuto[t] = (tr("la page \(c.numero) est déjà prise", "page \(c.numero) is already used", "a página \(c.numero) já está ocupada", "la página \(c.numero) ya está ocupada", "Seite \(c.numero) ist schon belegt", "la pagina \(c.numero) è già in uso"), true); return
         }
         let liens = TypeAuto.allCases.filter { auto[$0.rawValue].actif }.compactMap { x in Int(auto[x.rawValue].numero, radix: 16).map { (numero: $0, nom: x.nom) } }
         let l = Auto.composer(t, d.donnees, numero: n, liens: liens, maj: d.date, maintenant: Date())
@@ -988,7 +988,7 @@ final class Modele: ObservableObject {
         } else { service.supprimer(n); l.forEach(service.ajouter); if page == n { iSous = 0 }; pagesChangees() }
         origine[n] = "#auto"; pagesAuto[t] = n
         let h = Emetteur.format("HH:mm", d.date)
-        if etatAuto[t]?.erreur != false || etatAuto[t]?.texte.contains(h) != true { etatAuto[t] = (tr("à jour, \(h)", "updated \(h)", "atualizado, \(h)", "al día, \(h)", "Stand \(h)"), false) }
+        if etatAuto[t]?.erreur != false || etatAuto[t]?.texte.contains(h) != true { etatAuto[t] = (tr("à jour, \(h)", "updated \(h)", "atualizado, \(h)", "al día, \(h)", "Stand \(h)", "aggiornato, \(h)"), false) }
     }
     private func enleverAuto(_ t: TypeAuto) {
         guard let n = pagesAuto.removeValue(forKey: t) else { return }
@@ -1014,14 +1014,14 @@ final class Modele: ObservableObject {
             try JSONEncoder().encode(s).write(to: u, options: .atomic); aEnregistrer = false
         } catch {
             aEnregistrer = false                             // nouvel essai à la prochaine modification
-            noter(tr("Sauvegarde automatique impossible : \(error.localizedDescription)", "Autosave failed: \(error.localizedDescription)", "Gravação automática impossível: \(error.localizedDescription)", "Guardado automático imposible: \(error.localizedDescription)", "Automatisches Sichern nicht möglich: \(error.localizedDescription)"), erreur: true)
+            noter(tr("Sauvegarde automatique impossible : \(error.localizedDescription)", "Autosave failed: \(error.localizedDescription)", "Gravação automática impossível: \(error.localizedDescription)", "Guardado automático imposible: \(error.localizedDescription)", "Automatisches Sichern nicht möglich: \(error.localizedDescription)", "Salvataggio automatico non riuscito: \(error.localizedDescription)"), erreur: true)
         }
     }
     private func reprendreSession() -> Bool {
         guard let u = fichierSession, let d = try? Data(contentsOf: u) else { return false }
         guard let s = try? JSONDecoder().decode(Session.self, from: d) else {
             try? FileManager.default.moveItem(at: u, to: u.deletingPathExtension().appendingPathExtension("illisible-\(Int(Date().timeIntervalSince1970)).json"))
-            noter(tr("Session précédente illisible, mise de côté.", "Previous session unreadable, set aside.", "Sessão anterior ilegível, posta de parte.", "Sesión anterior ilegible, apartada.", "Vorherige Sitzung unlesbar, beiseitegelegt."), erreur: true); return false
+            noter(tr("Session précédente illisible, mise de côté.", "Previous session unreadable, set aside.", "Sessão anterior ilegível, posta de parte.", "Sesión anterior ilegible, apartada.", "Vorherige Sitzung unlesbar, beiseitegelegt.", "Sessione precedente illeggibile, messa da parte."), erreur: true); return false
         }
         s.pages.forEach(service.ajouter); exclues = Set(s.exclues); origine = s.origine
         nomService = s.nomService; horloge = s.horloge; lignesParTrame = s.lignes; dureeSousPage = s.duree
@@ -1030,7 +1030,7 @@ final class Modele: ObservableObject {
         for t in TypeAuto.allCases { if let n = Int(auto[t.rawValue].numero, radix: 16), origine[n] == "#auto" { pagesAuto[t] = n } }
         aller(service.pages[s.page] != nil ? s.page : numeros.first ?? 0x100)
         let n = numeros.count
-        noter(tr("Session précédente reprise : \(n) pages.", "Previous session restored: \(n) pages.", "Sessão anterior retomada: \(n) páginas.", "Sesión anterior recuperada: \(n) páginas.", "Vorherige Sitzung wiederhergestellt: \(n) Seiten."))
+        noter(tr("Session précédente reprise : \(n) pages.", "Previous session restored: \(n) pages.", "Sessão anterior retomada: \(n) páginas.", "Sesión anterior recuperada: \(n) páginas.", "Vorherige Sitzung wiederhergestellt: \(n) Seiten.", "Sessione precedente ripristinata: \(n) pagine."))
         return true
     }
 }

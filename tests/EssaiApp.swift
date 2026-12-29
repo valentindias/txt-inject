@@ -238,17 +238,19 @@ import AppKit
         // langues
         var journaux = Set<String>(), onglets = Set<String>()
         for l in Lang.allCases { m.lang = l; journaux.insert(m.journal[0].texte); onglets.insert(Onglet.allCases.map(\.titre).joined()) }
-        c("journal déjà écrit retraduit dans les 5 langues", journaux.count == 5 && !journaux.contains(""))
-        c("onglets dans les 5 langues", onglets.count == 5)
+        c("journal déjà écrit retraduit dans les 6 langues", journaux.count == 6 && !journaux.contains(""))
+        c("onglets dans les 6 langues", onglets.count == 6)
         let nPages = m.service.pages.count, jeuA = m.sous(a)[0].jeu
         m.lang = .es; m.creerPage(m.numeroLibre); m.ecrire(coder("ñ¿áé", jeu: m.courante!.jeu))
         c("page créée en espagnol : ñ ¿ á", m.courante!.jeu == 5 && m.titre(m.page) .contains("ñ¿áé") && m.service.pages.count == nPages + 1)
         m.lang = .de; m.creerPage(m.numeroLibre); m.ecrire(coder("äöüß", jeu: m.courante!.jeu))
         c("page créée en allemand : ä ö ü ß", m.titre(m.page).contains("äöüß"))
+        m.lang = .it; m.creerPage(m.numeroLibre); m.ecrire(coder("àèéìòù", jeu: m.courante!.jeu))
+        c("page créée en italien : à è é ì ò ù", m.courante!.jeu == 3 && m.titre(m.page).contains("àèéìòù")); m.lang = .de
         c("les pages existantes gardent leurs accents", m.sous(a)[0].jeu == jeuA)
         c("jours et mois de la diffusion dans la langue", Emetteur.format("EEEE", Date(timeIntervalSince1970: 0)) == "Donnerstag")
         let jours = Lang.allCases.flatMap { l -> [String] in m.lang = l; return (0..<7).map { Emetteur.format("EEE dd", Date(timeIntervalSince1970: Double($0) * 86400)) } }
-        c("date de l'en-tête : 6 caractères au plus dans les 5 langues", jours.allSatisfy { $0.count <= 6 }); m.lang = .de
+        c("date de l'en-tête : 6 caractères au plus dans les 6 langues", jours.allSatisfy { $0.count <= 6 }); m.lang = .de
         c("langue mémorisée", UserDefaults.standard.string(forKey: "lang") == "de"); m.lang = .fr
         exit(ok ? 0 : 1)
     }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reprend les traductions de l'app Mac : tr("fr", "en", "pt", "es", "de") → app/langues.json.
+"""Reprend les traductions de l'app Mac : tr("fr", "en", "pt", "es", "de", "it") → app/langues.json.
 Clé = texte français ; les valeurs insérées deviennent {0}, {1}… dans l'ordre du français."""
 import json, pathlib, re
 ici = pathlib.Path(__file__).resolve().parent
@@ -27,7 +27,7 @@ for f in sorted((ici / "../../App").glob("*.swift")):
         while s[i] == '"':
             x, i = chaine(s, i); a.append(x)
             i = re.compile(r"\s*,?\s*").match(s, i).end()
-        if len(a) != 5 or s[i] != ")": print("ignoré :", f.name, s[m.start():m.start() + 60]); continue
+        if len(a) != 6 or s[i] != ")": print("ignoré :", f.name, s[m.start():m.start() + 60]); continue
         rang = {}
         for x in a[0]:
             if isinstance(x, tuple): rang.setdefault(x[1], len(rang))
