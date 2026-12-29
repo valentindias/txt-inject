@@ -61,4 +61,6 @@ Application Electron, portage du code Swift. `app/moteur.js` (pages, paquets), `
 5. Joindre les trois archives et `SHA256SUMS.txt` à la version GitHub.
 
 ## À faire
+État détaillé et suite du travail : `REPRISE.md`.
+
 Essais sous Windows et Linux, essais avec le Pi, l'UltraStudio et un téléviseur. Son en SDI.
