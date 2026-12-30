@@ -5,6 +5,11 @@ Version publiée : **1.1** (Mac, Windows, Linux). `main` est à jour, rien en at
 ## Machines
 - **TXT-INJECT** se compile sur le MacBook (Mac, Windows et Linux). Étapes : « Publier une version » dans `README.md`.
 - **TXT-DIRECT** se compile sur le Mac Mini.
+- **Mac Mini** (relevé le 30 décembre) : sources dans `~/Desktop/txt-inject`, app 1.1 dans `~/Applications` (elle démarre).
+  La construction de TXT-INJECT n'y a pas encore été essayée.
+- **Blackmagic sur le Mac Mini** : Desktop Video 15.1 installé, pilotes activés (MacBook : 14.2.1). Le boîtier branché est un
+  **UltraStudio Recorder 3G** : entrées seulement, il ne peut pas émettre. Pour la sortie, brancher l'UltraStudio Monitor 3G
+  et vérifier d'abord qu'il est détecté.
 
 ## Fait dans la 1.1
 - Italien, sixième langue. `tr(...)` prend 6 textes : fr, en, pt, es, de, it. Tout nouveau texte doit les avoir tous, puis
