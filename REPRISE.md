@@ -1,4 +1,4 @@
-# Point de reprise — 29 décembre 2026
+# Point de reprise — 30 décembre 2026
 
 Version publiée : **1.1** (Mac, Windows, Linux). `main` est à jour, rien en attente.
 
@@ -12,12 +12,13 @@ Version publiée : **1.1** (Mac, Windows, Linux). `main` est à jour, rien en at
 - Une nouvelle page créée en italien prend le jeu de caractères télétexte italien (à è é ì ò ù).
 
 ## À faire
-1. **Premier essai avec un Raspberry Pi 4 et un téléviseur** : aucune sortie n'a encore été essayée avec du vrai matériel.
+1. **Premier essai avec un Raspberry Pi 4 et un téléviseur (à faire en premier)** : aucune sortie n'a encore été essayée avec du vrai matériel.
    Il faut un Pi sous Raspberry Pi OS Lite, un câble jack 3,5 mm vers composite et un téléviseur avec télétexte.
 2. Lancer les versions Windows et Linux sur de vrais PC : leurs essais n'ont tourné que sur Mac.
 3. UltraStudio Monitor 3G : trouver un convertisseur SDI vers composite qui conserve les lignes du télétexte.
 4. Émission d'Antiope : le décodeur et un générateur de signal sont dans la branche `antiope` de `txt-direct` (`ANTIOPE.md`).
-   Débit différent (6,203125 Mbit/s) : sortie par le Pi à étudier.
+   À faire une fois le décodeur validé sur une vraie
+   capture. Débit différent (6,203125 Mbit/s) : sortie par le Pi à étudier.
 5. Choisir la licence du dépôt.
 
 ## Pièges
